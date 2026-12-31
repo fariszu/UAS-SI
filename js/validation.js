@@ -3,6 +3,7 @@
  * Digunakan bersama oleh frontend (window.FormGuard) dan backend Express (require).
  * Mode data-validate:
  *   letters  : hanya huruf, spasi, titik (.), tanda petik tunggal ('); blokir angka & simbol.
+ *   orgname  : nama koperasi/organisasi; izinkan huruf, angka, spasi, . - ( ) ' ; blokir < > & ".
  *   numeric  : hanya digit 0-9 (pakai inputmode="numeric"); blokir huruf & simbol.
  *   username : hanya huruf, angka, titik (.), underscore (_); blokir spasi & < > & " '.
  *   password : wajib min 6 karakter; blokir karakter berbahaya < > & " '.
@@ -20,6 +21,11 @@
   var LETTERS_CHAR_RE = /^[A-Za-zÀ-ÿ\s.']$/;
   var LETTERS_STRIP_RE = /[^A-Za-zÀ-ÿ\s.']/g;
   var LETTERS_FULL_RE = /^[A-Za-zÀ-ÿ\s.']+$/;
+
+  var ORGNAME_CHAR_RE = /^[A-Za-zÀ-ÿ0-9\s.\-()']$/;
+  var ORGNAME_STRIP_RE = /[^A-Za-zÀ-ÿ0-9\s.\-()']/g;
+  var ORGNAME_FULL_RE = /^[A-Za-zÀ-ÿ0-9\s.\-()']+$/;
+  var ORGNAME_UNSAFE_RE = /[<>&"]/;
 
   var NUMERIC_CHAR_RE = /^[0-9]$/;
   var NUMERIC_STRIP_RE = /[^0-9]/g;
@@ -50,6 +56,9 @@
     var str = String(value == null ? "" : value);
     if (mode === "letters") {
       return collapseSpaces(str.replace(LETTERS_STRIP_RE, ""));
+    }
+    if (mode === "orgname") {
+      return collapseSpaces(str.replace(ORGNAME_STRIP_RE, ""));
     }
     if (mode === "numeric") {
       return str.replace(NUMERIC_STRIP_RE, "");
@@ -86,6 +95,16 @@
     if (mode === "letters") {
       if (!LETTERS_FULL_RE.test(value)) {
         return { valid: false, message: "Hanya huruf, spasi, titik (.), atau tanda petik tunggal (') yang diizinkan." };
+      }
+      if (value.replace(/[^A-Za-zÀ-ÿ]/g, "").length < 2) {
+        return { valid: false, message: "Masukkan minimal 2 huruf yang valid." };
+      }
+    } else if (mode === "orgname") {
+      if (ORGNAME_UNSAFE_RE.test(value)) {
+        return { valid: false, message: "Karakter berbahaya (<, >, &, \") tidak diizinkan." };
+      }
+      if (!ORGNAME_FULL_RE.test(value)) {
+        return { valid: false, message: "Hanya huruf, angka, spasi, titik (.), tanda hubung (-), kurung ( ), atau petik tunggal (') yang diizinkan." };
       }
       if (value.replace(/[^A-Za-zÀ-ÿ]/g, "").length < 2) {
         return { valid: false, message: "Masukkan minimal 2 huruf yang valid." };
@@ -164,6 +183,9 @@
     if (mode === "letters" && !LETTERS_CHAR_RE.test(key)) {
       return "Angka dan simbol tidak diizinkan pada kolom huruf.";
     }
+    if (mode === "orgname" && !ORGNAME_CHAR_RE.test(key)) {
+      return "Hanya huruf, angka, spasi, titik (.), tanda hubung (-), kurung ( ), atau petik tunggal (') yang diizinkan.";
+    }
     if (mode === "numeric" && !NUMERIC_CHAR_RE.test(key)) {
       return "Huruf dan simbol tidak diizinkan; gunakan angka (0-9) saja.";
     }
@@ -183,6 +205,7 @@
 
   function getPasteMessage(mode) {
     if (mode === "letters") return "Angka atau simbol pada teks yang ditempel otomatis dihapus.";
+    if (mode === "orgname") return "Karakter berbahaya atau simbol tidak valid pada nama koperasi otomatis dihapus.";
     if (mode === "numeric") return "Karakter non-angka pada teks yang ditempel otomatis dihapus.";
     if (mode === "username") return "Spasi atau karakter tidak valid pada username otomatis dihapus.";
     return "Karakter berbahaya (<, >, &, \", ') pada teks yang ditempel otomatis dihapus.";
@@ -202,8 +225,72 @@
     }
   }
 
+  var ALLOWED_FILE_EXTS = [".pdf", ".doc", ".docx", ".png", ".jpg", ".jpeg", ".webp", ".gif"];
+  var MAX_FILE_BYTES = 5 * 1024 * 1024;
+
+  function formatFileSize(bytes) {
+    var b = Number(bytes || 0);
+    if (b >= 1024 * 1024) return (b / (1024 * 1024)).toFixed(2) + " MB";
+    if (b >= 1024) return Math.round(b / 1024) + " KB";
+    return b + " B";
+  }
+
+  function validateFileInput(el) {
+    var files = el.files;
+    var required = el.hasAttribute("required");
+    var hasExisting = Boolean(el.getAttribute("data-existing-file"));
+    if (!files || files.length === 0) {
+      if (required && !hasExisting) {
+        return { valid: false, message: "Wajib memilih file dokumen (PDF, Word, atau gambar)." };
+      }
+      return { valid: true, message: "" };
+    }
+    var file = files[0];
+    var name = String(file.name || "");
+    var dotIdx = name.lastIndexOf(".");
+    var ext = dotIdx >= 0 ? name.slice(dotIdx).toLowerCase() : "";
+    if (ALLOWED_FILE_EXTS.indexOf(ext) === -1) {
+      return { valid: false, message: "Format file tidak didukung. Gunakan PDF, DOC, DOCX, atau gambar (PNG/JPG/WEBP)." };
+    }
+    if (file.size > MAX_FILE_BYTES) {
+      return { valid: false, message: "Ukuran file terlalu besar (maksimal 5 MB)." };
+    }
+    if (file.size === 0) {
+      return { valid: false, message: "File kosong dan tidak dapat diunggah." };
+    }
+    return { valid: true, message: "" };
+  }
+
+  function readFileAsPayload(fileInputEl) {
+    return new Promise(function (resolve, reject) {
+      if (!fileInputEl || !fileInputEl.files || !fileInputEl.files.length) {
+        resolve(null);
+        return;
+      }
+      var file = fileInputEl.files[0];
+      var check = validateFileInput(fileInputEl);
+      if (!check.valid) {
+        reject(new Error(check.message));
+        return;
+      }
+      var reader = new FileReader();
+      reader.onload = function () {
+        resolve({
+          name: file.name,
+          type: file.type || "application/octet-stream",
+          size: file.size,
+          data: String(reader.result || "")
+        });
+      };
+      reader.onerror = function () {
+        reject(new Error("Gagal membaca file " + file.name + "."));
+      };
+      reader.readAsDataURL(file);
+    });
+  }
+
   function isTrimmable(el) {
-    return el.tagName !== "SELECT" && el.type !== "date" && el.type !== "time" && el.type !== "password";
+    return el.tagName !== "SELECT" && el.type !== "date" && el.type !== "time" && el.type !== "password" && el.type !== "file";
   }
 
   function attachFormGuard(form, onValidSubmit) {
@@ -219,14 +306,19 @@
     }
 
     function validateControl(el, showError) {
-      var res = validateFieldValue(el.value, getFieldRules(el));
+      var res = el.type === "file"
+        ? validateFileInput(el)
+        : validateFieldValue(el.value, getFieldRules(el));
       setFieldVisualError(el, res.message, showError);
       return res.valid;
     }
 
     function updateSubmitState() {
       var allValid = getControls().every(function (el) {
-        return validateFieldValue(el.value, getFieldRules(el)).valid;
+        var res = el.type === "file"
+          ? validateFileInput(el)
+          : validateFieldValue(el.value, getFieldRules(el));
+        return res.valid;
       });
       if (submitBtn && !form.hasAttribute("data-busy")) {
         submitBtn.disabled = !allValid;
@@ -239,6 +331,15 @@
     );
 
     boundControls.forEach(function (el) {
+      if (el.type === "file") {
+        el.addEventListener("change", function () {
+          el.dataset.touched = "1";
+          validateControl(el, true);
+          updateSubmitState();
+        });
+        return;
+      }
+
       var mode = el.getAttribute("data-validate") || "";
 
       el.addEventListener("keydown", function (e) {
@@ -324,14 +425,16 @@
       if (form.hasAttribute("data-busy")) return;
       var firstInvalid = null;
       getControls().forEach(function (el) {
-        var mode = el.getAttribute("data-validate") || "";
-        if (isTrimmable(el)) {
-          el.value = mode === "username"
-            ? el.value.trim()
-            : collapseSpaces(el.value.trim());
-        }
-        if (mode) {
-          el.value = sanitizeByMode(el.value, mode);
+        if (el.type !== "file") {
+          var mode = el.getAttribute("data-validate") || "";
+          if (isTrimmable(el)) {
+            el.value = mode === "username"
+              ? el.value.trim()
+              : collapseSpaces(el.value.trim());
+          }
+          if (mode) {
+            el.value = sanitizeByMode(el.value, mode);
+          }
         }
         el.dataset.touched = "1";
         if (!validateControl(el, true) && !firstInvalid) {
@@ -393,6 +496,9 @@
     escapeHTML: escapeHTML,
     sanitizeByMode: sanitizeByMode,
     validateFieldValue: validateFieldValue,
+    validateFileInput: validateFileInput,
+    readFileAsPayload: readFileAsPayload,
+    formatFileSize: formatFileSize,
     attachFormGuard: attachFormGuard,
     attachSearchSanitizer: attachSearchSanitizer,
     setFieldVisualError: setFieldVisualError

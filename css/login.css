@@ -331,14 +331,14 @@ body.login-active .app-shell {
 }
 
 .login-demo-row {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: 8px;
 }
 
 .login-demo-btn {
-  height: 32px;
-  padding: 0 10px;
+  min-height: 31px;
+  padding: 5px 12px;
   border-radius: 9999px;
   border: 1px solid rgba(255, 255, 255, 0.28);
   background: rgba(255, 255, 255, 0.08);
@@ -351,8 +351,6 @@ body.login-active .app-shell {
   align-items: center;
   justify-content: center;
   white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
   transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease, transform 140ms ease;
 }
 

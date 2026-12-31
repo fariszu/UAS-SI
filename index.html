@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SIM-DEKOPINDA — Kabupaten Bandung</title>
-  <meta name="description" content="Sistem Informasi Manajemen Terpadu DEKOPINDA Kabupaten Bandung dengan 1 pintu login RBAC (TPS, MIS, EIS) berbasis Node.js dan MySQL." />
+  <meta name="description" content="Sistem Informasi Manajemen Terpadu DEKOPINDA Kabupaten Bandung berbasis Node.js dan MySQL." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -12,10 +12,9 @@
   <link rel="stylesheet" href="css/login.css" />
 </head>
 <body class="login-active">
-  <!-- ==================== GERBANG UTAMA: 1 PINTU LOGIN TERPADU ==================== -->
+  <!-- ==================== HALAMAN LOGIN TERPADU ==================== -->
   <section id="login-screen" class="login-screen" aria-label="Halaman Login Terpadu SIM-DEKOPINDA">
     <div class="login-card">
-      <!-- Panel Kiri (Putih) -->
       <div class="login-panel-left">
         <div class="login-brand">
           <img src="assets/logo-koperasi.jpg" alt="Lambang Koperasi Indonesia" class="login-logo" width="54" height="54" />
@@ -51,13 +50,8 @@
               <rect x="168" y="88" width="122" height="84" rx="8" fill="#FFFFFF" stroke="#B7DDD7" stroke-width="1.5" />
               <rect x="180" y="100" width="54" height="6" rx="3" fill="#D9F0EC" />
               <line x1="180" y1="154" x2="278" y2="154" stroke="#DCEEEB" stroke-width="1.5" />
-              <line x1="180" y1="138" x2="278" y2="138" stroke="#EDF7F5" stroke-width="1" />
-              <line x1="180" y1="122" x2="278" y2="122" stroke="#EDF7F5" stroke-width="1" />
               <path d="M184 148L202 134L218 140L236 122L254 128L274 108" stroke="#0F766E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
               <path d="M184 148L202 134L218 140L236 122L254 128L274 108V154H184V148Z" fill="#5EEAD4" fill-opacity="0.18" />
-              <circle cx="202" cy="134" r="3" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.8" />
-              <circle cx="236" cy="122" r="3" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.8" />
-              <circle cx="274" cy="108" r="3" fill="#0F766E" />
             </g>
             <g>
               <rect x="276" y="42" width="114" height="82" rx="8" fill="#FFFFFF" stroke="#B7DDD7" stroke-width="1.5" />
@@ -68,16 +62,6 @@
               <rect x="324" y="74" width="10" height="40" rx="2" fill="#0F766E" />
               <rect x="340" y="88" width="10" height="26" rx="2" fill="#8CD2C7" />
               <rect x="356" y="68" width="10" height="46" rx="2" fill="#134E4A" />
-              <line x1="286" y1="114" x2="376" y2="114" stroke="#B7DDD7" stroke-width="1.5" />
-            </g>
-            <g>
-              <rect x="352" y="142" width="38" height="48" rx="5" fill="#FFFFFF" stroke="#B7DDD7" stroke-width="1.5" />
-              <rect x="360" y="152" width="22" height="4" rx="2" fill="#B7DDD7" />
-              <rect x="360" y="162" width="18" height="4" rx="2" fill="#DCEEEB" />
-              <rect x="360" y="172" width="22" height="4" rx="2" fill="#DCEEEB" />
-              <path d="M326 206H362V230H326V206Z" fill="#7AC2B7" />
-              <path d="M326 206L333 198H346L350 206H326Z" fill="#5BAFA3" />
-              <rect x="331" y="210" width="26" height="14" rx="2" fill="#FFFFFF" />
             </g>
             <rect x="88" y="242" width="286" height="8" rx="4" fill="#B7DDD7" />
             <rect x="116" y="250" width="8" height="26" rx="2" fill="#7AC2B7" />
@@ -87,35 +71,24 @@
               <path d="M119 152C120 140 142 138 145 151C141 146 126 146 119 152Z" fill="#1E293B" />
               <path d="M112 184C114 171 124 168 134 168C144 168 153 172 158 184L170 208L158 214L149 198L148 232H116L113 204L112 184Z" fill="#7CC9B8" />
               <path d="M116 230H148L150 276H136L132 246L127 276H113L116 230Z" fill="#134E4A" />
-              <path d="M158 206L172 216L169 222L153 212Z" fill="#F2C9B5" />
             </g>
-            <rect x="158" y="232" width="44" height="10" rx="2" fill="#0F766E" />
-            <rect x="162" y="224" width="38" height="8" rx="2" fill="#5EB5A9" />
             <g>
               <circle cx="196" cy="184" r="11" fill="#E8B9A3" />
               <path d="M185 182C186 171 206 170 207 183C203 177 190 177 185 182Z" fill="#0F172A" />
-              <circle cx="209" cy="184" r="4.5" fill="#0F172A" />
               <path d="M180 212C182 198 190 196 198 196C206 196 213 200 216 214L220 242H176L180 212Z" fill="#14867C" />
               <path d="M202 222H236L230 242H196L202 222Z" fill="#E2EFEF" stroke="#5BAFA3" stroke-width="1.5" />
-              <circle cx="216" cy="232" r="2.2" fill="#0F766E" />
             </g>
             <g>
               <circle cx="268" cy="158" r="12" fill="#F2C9B5" />
               <path d="M254 166C252 148 278 142 282 160C284 168 282 178 276 182C273 170 264 168 254 166Z" fill="#0F172A" />
               <path d="M252 184C254 174 261 172 269 172C277 172 284 175 288 188L292 228H248L252 184Z" fill="#7CC9B8" />
               <path d="M248 228H288L285 276H272L268 242L262 276H249L248 228Z" fill="#0F4C46" />
-              <rect x="256" y="196" width="22" height="26" rx="3" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5" />
-              <line x1="261" y1="205" x2="273" y2="205" stroke="#8CD2C7" stroke-width="2" />
-              <line x1="261" y1="212" x2="270" y2="212" stroke="#8CD2C7" stroke-width="2" />
-              <path d="M254 186L236 178L239 172L258 180Z" fill="#7CC9B8" />
-              <circle cx="235" cy="175" r="4" fill="#F2C9B5" />
             </g>
             <g>
               <circle cx="318" cy="190" r="11" fill="#F2C9B5" />
               <path d="M306 196C305 180 326 174 331 190C333 198 331 206 324 210C321 198 314 196 306 196Z" fill="#0F172A" />
               <path d="M302 214C305 204 313 202 321 202C329 202 336 208 338 222L340 242H296L302 214Z" fill="#134E4A" />
               <path d="M276 222H308L312 242H280L276 222Z" fill="#FFFFFF" stroke="#5BAFA3" stroke-width="1.5" />
-              <rect x="330" y="218" width="16" height="44" rx="6" fill="#C4E2DD" />
             </g>
           </svg>
         </div>
@@ -127,10 +100,9 @@
         </svg>
       </div>
 
-      <!-- Panel Kanan (Hijau Tua Emerald) -->
       <div class="login-panel-right">
         <h1 class="login-heading">Masuk SIM-DEKOPINDA</h1>
-        <p class="login-subheading">1 Pintu Login Terpadu Pengurus &amp; Anggota</p>
+        <p class="login-subheading">Portal Terpadu Pengurus, Lembaga &amp; Anggota</p>
 
         <div id="login-alert" class="login-alert" role="alert" aria-live="polite" hidden></div>
 
@@ -138,18 +110,7 @@
           <div class="login-field">
             <label class="login-label" for="login-username">Username</label>
             <div class="login-input-wrap">
-              <input
-                id="login-username"
-                name="username"
-                type="text"
-                class="login-input"
-                placeholder="Masukkan username..."
-                data-validate="username"
-                data-minlen="3"
-                autocomplete="username"
-                spellcheck="false"
-                required
-              />
+              <input id="login-username" name="username" type="text" class="login-input" placeholder="Masukkan username..." data-validate="username" data-minlen="3" autocomplete="username" spellcheck="false" required />
             </div>
             <p class="login-field-error field-error" aria-live="polite"></p>
           </div>
@@ -157,24 +118,8 @@
           <div class="login-field">
             <label class="login-label" for="login-password">Password</label>
             <div class="login-input-wrap">
-              <input
-                id="login-password"
-                name="password"
-                type="password"
-                class="login-input login-input--password"
-                placeholder="Masukkan password..."
-                data-validate="password"
-                data-minlen="6"
-                autocomplete="current-password"
-                required
-              />
-              <button
-                type="button"
-                id="btn-toggle-password"
-                class="login-eye-btn"
-                aria-label="Tampilkan password"
-                aria-pressed="false"
-              >
+              <input id="login-password" name="password" type="password" class="login-input login-input--password" placeholder="Masukkan password..." data-validate="password" data-minlen="6" autocomplete="current-password" required />
+              <button type="button" id="btn-toggle-password" class="login-eye-btn" aria-label="Tampilkan password" aria-pressed="false">
                 <svg id="icon-password-eye" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" />
                   <circle cx="12" cy="12" r="3" />
@@ -184,22 +129,16 @@
             <p class="login-field-error field-error" aria-live="polite"></p>
           </div>
 
-          <button type="submit" id="btn-login-submit" class="login-submit-btn" disabled>
-            Masuk ke Sistem
-          </button>
+          <button type="submit" id="btn-login-submit" class="login-submit-btn" disabled>Login</button>
         </form>
 
-        <!-- 6 Tombol Isi Cepat Akun Demo (4 Unsur Organisasi) -->
         <div class="login-demo-section" aria-label="Isi Cepat Akun Demo">
           <div class="login-demo-row">
-            <button type="button" class="login-demo-btn" data-demo-key="didi" title="Unsur Sekretariat - Pak Didi (Bagian Umum)">Pak Didi</button>
-            <button type="button" class="login-demo-btn" data-demo-key="ahmad" title="Unsur Sekretariat - Pak Ahmad (Bendahara & Admin)">Pak Ahmad</button>
-            <button type="button" class="login-demo-btn" data-demo-key="sekretaris" title="Unsur Sekretariat - Drs. Asep Rusmana, M.Si.">Sekretaris</button>
-            <button type="button" class="login-demo-btn" data-demo-key="bpkh" title="Unsur Bidang & Badan Khusus - Saefudin (BPKH / Diklat / JUK)">Bidang / BPKH</button>
-            <button type="button" class="login-demo-btn" data-demo-key="ketua" title="Unsur Pimpinan & Konsultatif - H. Juanda, M.M.">Pimpinan / Ketua</button>
-            <button type="button" class="login-demo-btn" data-demo-key="anggota" title="Anggota Koperasi - Koperasi Rukun Mekar">Anggota Koperasi</button>
+            <button type="button" class="login-demo-btn" data-demo-key="ketua">Ketua</button>
+            <button type="button" class="login-demo-btn" data-demo-key="sekretariat">Sekretariat</button>
+            <button type="button" class="login-demo-btn" data-demo-key="bendahara">Bendahara</button>
+            <button type="button" class="login-demo-btn" data-demo-key="anggota">Pengurus Koperasi</button>
           </div>
-          <p id="login-demo-hint" class="login-demo-hint" aria-live="polite">Pilih salah satu akun demo di atas untuk mengisi form secara otomatis.</p>
         </div>
 
         <div class="login-back-wrap">
@@ -209,14 +148,15 @@
     </div>
   </section>
 
-  <!-- ==================== APLIKASI TERPADU (RBAC) ==================== -->
+  <!-- ==================== APLIKASI TERPADU ==================== -->
   <div class="app-shell">
     <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
 
-    <!-- Sidebar Navigasi (disaring otomatis berdasarkan peran) -->
     <aside id="sidebar" class="sidebar" aria-label="Navigasi Utama">
       <div class="sidebar-brand">
-        <img src="assets/logo-koperasi.jpg" alt="Lambang Koperasi" class="brand-logo-img" width="36" height="36" />
+        <button type="button" id="btn-logo-logout" class="brand-logout-btn" title="Klik logo untuk keluar (Logout)" aria-label="Klik logo untuk keluar dari sistem">
+          <img src="assets/logo-koperasi.jpg" alt="Lambang Koperasi Indonesia" class="brand-logo-img" width="36" height="36" />
+        </button>
         <div class="brand-text">
           <div class="brand-title">SIM-DEKOPINDA</div>
           <div class="brand-subtitle">Kabupaten Bandung</div>
@@ -224,57 +164,54 @@
       </div>
 
       <nav class="sidebar-nav" id="sidebar-nav">
-        <!-- Menu Pengurus -->
-        <div class="sidebar-section-label nav-group-pengurus">Ringkasan Pimpinan</div>
-        <button type="button" class="nav-item" data-route="dashboard" data-roles="admin_utama,admin_pendamping,sekretaris,ketua">
-          <span class="nav-label">Dashboard Eksekutif</span>
-          <span class="layer-pill layer-eis">EIS</span>
+        <!-- Menu Pimpinan, Sekretariat & Bendahara -->
+        <div class="sidebar-section-label nav-group-office">Ringkasan Pimpinan</div>
+        <button type="button" class="nav-item" data-route="dashboard" data-roles="ketua,sekretariat,bendahara">
+          <span class="nav-label" id="nav-dashboard-label">Dashboard Pimpinan</span>
         </button>
 
-        <div class="sidebar-section-label nav-group-bidang" hidden>Bidang &amp; Badan Khusus</div>
-        <div class="sidebar-section-label nav-group-pengurus">Operasional &amp; Laporan</div>
-        <button type="button" class="nav-item" data-route="koperasi" data-roles="admin_utama,admin_pendamping,sekretaris,ketua">
-          <span class="nav-label">Data Koperasi</span>
+        <div class="sidebar-section-label nav-group-office">Operasional &amp; Laporan</div>
+        <button type="button" class="nav-item" data-route="koperasi" data-roles="ketua,sekretariat,bendahara">
+          <span class="nav-label" id="nav-koperasi-label">Data Koperasi</span>
           <span id="nav-pending-badge" class="nav-count-pill tabular-nums" hidden>0</span>
         </button>
-        <button type="button" class="nav-item" data-route="rat" data-roles="admin_utama,admin_pendamping,sekretaris,bidang_bpkh,ketua">
-          <span class="nav-label">Monitoring RAT &amp; Surat</span>
-          <span class="layer-pill layer-mis">MIS</span>
+        <button type="button" class="nav-item" data-route="rat" data-roles="ketua,sekretariat">
+          <span class="nav-label" id="nav-rat-label">Monitoring RAT &amp; Surat</span>
+          <span id="nav-rat-badge" class="nav-count-pill nav-count-pill--info tabular-nums" hidden>0</span>
         </button>
-        <button type="button" class="nav-item" data-route="mediasi" data-roles="admin_utama,admin_pendamping,sekretaris,bidang_bpkh,ketua">
-          <span class="nav-label">Mediasi &amp; BPKH</span>
-          <span class="layer-pill layer-mis">MIS</span>
+        <button type="button" class="nav-item" data-route="mediasi" data-roles="ketua,sekretariat">
+          <span class="nav-label" id="nav-mediasi-label">Mediasi &amp; BPKH</span>
+          <span id="nav-mediasi-badge" class="nav-count-pill nav-count-pill--alert tabular-nums" hidden>0</span>
         </button>
-        <button type="button" class="nav-item" data-route="diklat" data-roles="admin_utama,admin_pendamping,sekretaris,bidang_bpkh,ketua">
-          <span class="nav-label">Agenda Diklat</span>
-          <span class="layer-pill layer-tps">TPS</span>
+        <button type="button" class="nav-item" data-route="diklat" data-roles="ketua,sekretariat">
+          <span class="nav-label" id="nav-diklat-label">Diklat &amp; Lembaga Teknis</span>
+          <span id="nav-diklat-badge" class="nav-count-pill nav-count-pill--info tabular-nums" hidden>0</span>
         </button>
-        <button type="button" class="nav-item" data-route="keuangan" data-roles="admin_utama,admin_pendamping,sekretaris,ketua">
-          <span class="nav-label">Keuangan (Neraca &amp; LRA)</span>
-          <span class="layer-pill layer-mis">MIS</span>
-        </button>
-        <button type="button" class="nav-item" data-route="juk" data-roles="admin_utama,admin_pendamping,sekretaris,bidang_bpkh,ketua">
+        <button type="button" class="nav-item" data-route="juk" data-roles="ketua,sekretariat">
           <span class="nav-label">Direktori Usaha (JUK)</span>
-          <span class="layer-pill layer-mis">MIS</span>
+          <span id="nav-juk-badge" class="nav-count-pill nav-count-pill--info tabular-nums" hidden>0</span>
+        </button>
+        <button type="button" class="nav-item" data-route="keuangan" data-roles="ketua,sekretariat,bendahara">
+          <span class="nav-label">Keuangan &amp; Iuran</span>
+          <span id="nav-keuangan-badge" class="nav-count-pill tabular-nums" hidden>0</span>
         </button>
 
         <!-- Menu Anggota Koperasi -->
-        <div class="sidebar-section-label nav-group-anggota">Layanan Anggota</div>
+        <div class="sidebar-section-label nav-group-anggota" hidden>Layanan Anggota</div>
         <button type="button" class="nav-item" data-route="anggota-profil" data-roles="anggota">
-          <span class="nav-label">Profil Koperasi Saya</span>
-          <span class="layer-pill layer-tps">TPS</span>
+          <span class="nav-label">Profil &amp; Iuran Koperasi Saya</span>
+          <span id="nav-anggota-iuran-badge" class="nav-count-pill tabular-nums" hidden>0</span>
         </button>
         <button type="button" class="nav-item" data-route="anggota-rat" data-roles="anggota">
-          <span class="nav-label">Kirim Undangan RAT</span>
-          <span class="layer-pill layer-tps">TPS</span>
+          <span class="nav-label">Undangan &amp; Laporan RAT</span>
+          <span id="nav-anggota-rat-badge" class="nav-count-pill nav-count-pill--info tabular-nums" hidden>0</span>
         </button>
         <button type="button" class="nav-item" data-route="anggota-mediasi" data-roles="anggota">
           <span class="nav-label">Mediasi &amp; Bantuan Hukum</span>
-          <span class="layer-pill layer-mis">4 Tahap</span>
+          <span id="nav-anggota-mediasi-badge" class="nav-count-pill nav-count-pill--alert tabular-nums" hidden>0</span>
         </button>
         <button type="button" class="nav-item" data-route="anggota-diklat-juk" data-roles="anggota">
           <span class="nav-label">Diklat &amp; Direktori JUK</span>
-          <span class="layer-pill layer-mis">MIS</span>
         </button>
       </nav>
 
@@ -287,12 +224,11 @@
           <button type="button" id="btn-logout" class="btn-ghost-sm">Keluar</button>
         </div>
         <div id="db-status-badge" class="db-status db-connecting">Menghubungkan MySQL…</div>
-        <div class="org-period">Masa Bhakti 2025 s.d. 2030 &bull; <span id="sidebar-total-koperasi" class="tabular-nums">283</span> Aktif</div>
+        <div class="org-period">Masa Bhakti 2025 s.d. 2030 &bull; <span id="sidebar-total-koperasi" class="tabular-nums">243</span> Aktif</div>
         <button type="button" id="btn-reset-demo" class="btn-ghost-sm" hidden>Reset Data Demo</button>
       </div>
     </aside>
 
-    <!-- Konten Utama -->
     <div class="main-wrapper">
       <header class="topbar">
         <div class="topbar-left">
@@ -302,92 +238,69 @@
             </svg>
           </button>
           <div>
-            <h1 id="page-title" class="page-title">Dashboard Eksekutif Pimpinan</h1>
-            <p id="page-subtitle" class="page-subtitle">Ringkasan strategis pembinaan koperasi Kabupaten Bandung</p>
+            <h1 id="page-title" class="page-title">Dashboard Pimpinan</h1>
+            <p id="page-subtitle" class="page-subtitle">Ringkasan pembinaan koperasi Kabupaten Bandung</p>
           </div>
         </div>
         <div class="topbar-right">
-          <span id="readonly-badge" class="readonly-badge" hidden>Mode Pantau (Read-Only)</span>
-          <span id="topbar-layer-badge" class="layer-badge layer-eis">EIS — Level Puncak</span>
+          <span id="readonly-badge" class="readonly-badge" hidden>Mode Pantau (Baca Saja)</span>
+          <span id="topbar-unit-badge" class="layer-badge layer-eis">DEKOPINDA Kab. Bandung</span>
+
+          <div id="notif-wrapper" class="notif-wrapper">
+            <button type="button" id="btn-notif-toggle" class="notif-btn" aria-label="Notifikasi Proses &amp; Tugas" aria-expanded="false" aria-controls="notif-dropdown" title="Lihat yang belum selesai / sedang diproses">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+              </svg>
+              <span id="notif-badge-count" class="notif-badge tabular-nums" hidden>0</span>
+            </button>
+            <div id="notif-dropdown" class="notif-dropdown" hidden>
+              <div class="notif-dropdown-header">
+                <strong>Perlu Ditindaklanjuti</strong>
+                <span id="notif-summary-text" class="notif-summary-text">0 item</span>
+              </div>
+              <ul id="notif-list" class="notif-list"></ul>
+            </div>
+          </div>
+
+          <button type="button" id="btn-topbar-logout" class="btn-logout-topbar" title="Keluar dari akun">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
+              <polyline points="16 17 21 12 16 7"/>
+              <line x1="21" y1="12" x2="9" y2="12"/>
+            </svg>
+            <span>Keluar</span>
+          </button>
         </div>
       </header>
 
       <main class="content-area">
-        <!-- ==================== VIEW: DASHBOARD EIS ==================== -->
+        <!-- ==================== VIEW: DASHBOARD PIMPINAN ==================== -->
         <section id="view-dashboard" class="view-section">
           <div class="kpi-grid">
             <article class="kpi-card">
-              <div class="kpi-head">
-                <span class="kpi-label">Koperasi Aktif Binaan</span>
-                <span class="layer-pill layer-eis">EIS</span>
-              </div>
+              <div class="kpi-head"><span class="kpi-label">Koperasi Aktif Binaan</span></div>
               <div id="kpi-total-koperasi" class="kpi-value tabular-nums">0</div>
-              <div id="kpi-total-koperasi-sub" class="kpi-meta">Tersebar di 20 kecamatan Kab. Bandung</div>
+              <div class="kpi-meta">Sesuai daftar anggota koperasi terdaftar</div>
             </article>
-
-            <article class="kpi-card">
-              <div class="kpi-head">
-                <span class="kpi-label">Antrean Verifikasi Baru</span>
-                <span class="layer-pill layer-tps">TPS</span>
-              </div>
+            <article id="kpi-card-pending" class="kpi-card">
+              <div class="kpi-head"><span class="kpi-label">Antrean Verifikasi</span></div>
               <div id="kpi-pending-count" class="kpi-value tabular-nums">0</div>
-              <div class="kpi-meta">Pendaftaran online menunggu persetujuan</div>
+              <div class="kpi-meta">Pendaftaran baru menunggu persetujuan</div>
             </article>
-
-            <article class="kpi-card">
-              <div class="kpi-head">
-                <span class="kpi-label">Kepatuhan RAT 2026</span>
-                <span class="layer-pill layer-mis">MIS</span>
-              </div>
+            <article id="kpi-card-rat" class="kpi-card">
+              <div class="kpi-head"><span class="kpi-label">Kepatuhan RAT</span></div>
               <div id="kpi-rat-percent" class="kpi-value tabular-nums">0%</div>
               <div id="kpi-rat-sub" class="kpi-meta">0 dari 0 koperasi sudah RAT</div>
             </article>
-
-            <article class="kpi-card">
-              <div class="kpi-head">
-                <span class="kpi-label">Kasus BPKH Aktif</span>
-                <span class="layer-pill layer-mis">MIS</span>
-              </div>
+            <article id="kpi-card-mediasi" class="kpi-card">
+              <div class="kpi-head"><span class="kpi-label">Kasus Mediasi &amp; BPKH Aktif</span></div>
               <div id="kpi-mediasi-aktif" class="kpi-value tabular-nums">0</div>
-              <div id="kpi-mediasi-sub" class="kpi-meta">0 menunggu disposisi Sekretaris</div>
+              <div id="kpi-mediasi-sub" class="kpi-meta">0 menunggu keputusan Ketua</div>
             </article>
           </div>
 
-          <div class="card">
-            <div class="card-header">
-              <div>
-                <h2 class="card-title">Aliran Sistem Informasi (TPS &rarr; MIS &rarr; EIS)</h2>
-                <p class="card-desc">Setiap input operasional di TPS otomatis terakumulasi ke laporan MIS dan ringkasan eksekutif Ketua DEKOPINDA.</p>
-              </div>
-            </div>
-            <div class="flow-grid">
-              <div class="flow-step">
-                <div class="flow-step-head">
-                  <span class="layer-pill layer-tps">1. TPS (Operasional)</span>
-                  <span id="flow-tps-count" class="flow-metric tabular-nums">0 entri</span>
-                </div>
-                <p class="flow-text">Registrasi koperasi, undangan RAT (Web/Inking/WA), pengajuan mediasi, peserta diklat, dan transaksi keuangan.</p>
-              </div>
-              <div class="flow-arrow" aria-hidden="true">&rarr;</div>
-              <div class="flow-step">
-                <div class="flow-step-head">
-                  <span class="layer-pill layer-mis">2. MIS (Manajemen)</span>
-                  <span id="flow-mis-modal" class="flow-metric tabular-nums">Rp 0</span>
-                </div>
-                <p class="flow-text">Verifikasi koperasi, disposisi Sekretaris ke BPKH, buku agenda surat, serta rekap Neraca dan LRA.</p>
-              </div>
-              <div class="flow-arrow" aria-hidden="true">&rarr;</div>
-              <div class="flow-step">
-                <div class="flow-step-head">
-                  <span class="layer-pill layer-eis">3. EIS (Pimpinan)</span>
-                  <span class="flow-metric">Mode Pantau</span>
-                </div>
-                <p class="flow-text">Grafik kepatuhan kecamatan, distribusi 4 tahap BPKH, perbandingan LRA, dan audit trail aktivitas.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="charts-grid">
+          <div id="dashboard-charts-grid" class="charts-grid">
             <div class="card">
               <div class="card-header">
                 <div>
@@ -426,8 +339,8 @@
             <div class="card">
               <div class="card-header">
                 <div>
-                  <h2 class="card-title">Log Aktivitas (Audit Trail)</h2>
-                  <p class="card-desc">Rekam jejak autentikasi dan pembaruan data terbaru di MySQL.</p>
+                  <h2 class="card-title">Log Aktivitas Terbaru</h2>
+                  <p class="card-desc">Rekam jejak pembaruan data terbaru pada database MySQL.</p>
                 </div>
               </div>
               <ul id="dashboard-activity-list" class="activity-list"></ul>
@@ -444,7 +357,7 @@
             </div>
             <div class="toolbar-actions">
               <button type="button" id="btn-export-koperasi" class="btn-secondary">Export CSV</button>
-              <button type="button" id="btn-open-add-koperasi" class="btn-primary">+ Tambah Koperasi</button>
+              <button type="button" id="btn-open-add-koperasi" class="btn-primary">+ Tambah Koperasi (Input Kantor)</button>
             </div>
           </div>
 
@@ -452,21 +365,25 @@
             <div class="toolbar" style="margin-bottom: 12px;">
               <div class="toolbar-filters">
                 <div class="search-wrap">
-                  <input id="kop-search" type="search" class="input-control" placeholder="Cari nama koperasi, badan hukum, atau ketua…" />
+                  <input id="kop-search" type="search" class="input-control" placeholder="Cari nama koperasi, no. anggota, desa, atau ketua…" />
                 </div>
                 <select id="kop-filter-jenis" class="select-control">
-                  <option value="all">Semua Jenis</option>
+                  <option value="all">Semua Jenis (UU 25/1992)</option>
                   <option value="Simpan Pinjam">Simpan Pinjam</option>
                   <option value="Konsumen">Konsumen</option>
                   <option value="Produsen">Produsen</option>
                   <option value="Jasa">Jasa</option>
-                  <option value="Pemasaran">Pemasaran</option>
                 </select>
                 <select id="kop-filter-rat" class="select-control">
                   <option value="all">Semua Status RAT</option>
                   <option value="Sudah RAT">Sudah RAT</option>
                   <option value="Terjadwal">Terjadwal</option>
                   <option value="Belum RAT">Belum RAT</option>
+                </select>
+                <select id="kop-filter-verifikasi" class="select-control">
+                  <option value="all">Semua Status Keanggotaan</option>
+                  <option value="Aktif">Aktif</option>
+                  <option value="Tidak Aktif">Tidak Aktif</option>
                 </select>
               </div>
             </div>
@@ -477,11 +394,12 @@
                   <thead>
                     <tr>
                       <th>ID</th>
-                      <th>Nama Koperasi &amp; Badan Hukum</th>
-                      <th>Kecamatan</th>
+                      <th>Nama Koperasi &amp; Dokumen BH</th>
+                      <th>Desa &amp; Kecamatan</th>
                       <th>Jenis</th>
                       <th>Ketua &amp; Kontak</th>
                       <th class="num-col">Anggota</th>
+                      <th>Status</th>
                       <th>Status RAT</th>
                       <th class="action-col">Aksi</th>
                     </tr>
@@ -507,8 +425,8 @@
                   <thead>
                     <tr>
                       <th>ID</th>
-                      <th>Calon Koperasi &amp; Badan Hukum</th>
-                      <th>Kecamatan &amp; Jenis</th>
+                      <th>Calon Koperasi &amp; Bukti BH</th>
+                      <th>Desa, Kecamatan &amp; Jenis</th>
                       <th>Ketua &amp; Telepon</th>
                       <th class="num-col">Anggota</th>
                       <th>Sumber</th>
@@ -525,22 +443,10 @@
         <!-- ==================== VIEW: MONITORING RAT & BUKU AGENDA SURAT ==================== -->
         <section id="view-rat" class="view-section">
           <div class="mini-kpi-grid">
-            <div class="mini-kpi">
-              <span class="mini-kpi-label">Sudah RAT</span>
-              <strong id="rat-count-sudah" class="mini-kpi-val tabular-nums">0</strong>
-            </div>
-            <div class="mini-kpi">
-              <span class="mini-kpi-label">Undangan Terjadwal</span>
-              <strong id="rat-count-terjadwal" class="mini-kpi-val tabular-nums">0</strong>
-            </div>
-            <div class="mini-kpi">
-              <span class="mini-kpi-label">Belum RAT</span>
-              <strong id="rat-count-belum" class="mini-kpi-val tabular-nums">0</strong>
-            </div>
-            <div class="mini-kpi">
-              <span class="mini-kpi-label">Tingkat Kepatuhan</span>
-              <strong id="rat-count-persen" class="mini-kpi-val tabular-nums">0%</strong>
-            </div>
+            <div class="mini-kpi"><span class="mini-kpi-label">Sudah RAT</span><strong id="rat-count-sudah" class="mini-kpi-val tabular-nums">0</strong></div>
+            <div class="mini-kpi"><span class="mini-kpi-label">Undangan Terjadwal</span><strong id="rat-count-terjadwal" class="mini-kpi-val tabular-nums">0</strong></div>
+            <div class="mini-kpi"><span class="mini-kpi-label">Belum RAT</span><strong id="rat-count-belum" class="mini-kpi-val tabular-nums">0</strong></div>
+            <div class="mini-kpi"><span class="mini-kpi-label">Tingkat Kepatuhan</span><strong id="rat-count-persen" class="mini-kpi-val tabular-nums">0%</strong></div>
           </div>
 
           <div class="toolbar">
@@ -549,18 +455,20 @@
               <select id="rat-filter-sumber" class="select-control">
                 <option value="all">Semua Sumber Berkas</option>
                 <option value="Web Online">Web Online</option>
-                <option value="Inking System / Fisik">Inking System / Fisik</option>
+                <option value="Surat Fisik / Kantor">Surat Fisik / Kantor</option>
                 <option value="WhatsApp">WhatsApp</option>
               </select>
               <select id="rat-filter-status" class="select-control">
                 <option value="all">Semua Status</option>
-                <option value="Terjadwal">Terjadwal</option>
+                <option value="Menunggu Penugasan Ketua">Menunggu Penugasan Ketua</option>
+                <option value="Ditugaskan">Ditugaskan</option>
+                <option value="Berhalangan - Menunggu Laporan">Berhalangan - Menunggu Laporan</option>
                 <option value="Selesai Hadir">Selesai Hadir</option>
               </select>
             </div>
             <div class="toolbar-actions">
               <button type="button" id="btn-export-rat" class="btn-secondary">Export CSV</button>
-              <button type="button" id="btn-open-add-rat" class="btn-primary">+ Input Undangan RAT</button>
+              <button type="button" id="btn-open-add-rat" class="btn-primary">+ Input Surat RAT (Luar Web / Kantor)</button>
             </div>
           </div>
 
@@ -569,8 +477,8 @@
               <table class="data-table">
                 <thead>
                   <tr>
-                    <th>Nomor Surat</th>
-                    <th>Tanggal &amp; Jam</th>
+                    <th>Nomor Surat &amp; Laporan</th>
+                    <th>Tanggal &amp; Waktu</th>
                     <th>Nama Koperasi</th>
                     <th>Sumber Berkas</th>
                     <th>Pengurus Hadir</th>
@@ -584,25 +492,13 @@
           </div>
         </section>
 
-        <!-- ==================== VIEW: MEDIASI & BPKH (4 TAHAP + DISPOSISI) ==================== -->
+        <!-- ==================== VIEW: MEDIASI & BPKH ==================== -->
         <section id="view-mediasi" class="view-section">
           <div class="mini-kpi-grid">
-            <div class="mini-kpi">
-              <span class="mini-kpi-label">Diajukan ke Sekretaris</span>
-              <strong id="med-count-1" class="mini-kpi-val tabular-nums">0</strong>
-            </div>
-            <div class="mini-kpi">
-              <span class="mini-kpi-label">Disposisi ke BPKH</span>
-              <strong id="med-count-2" class="mini-kpi-val tabular-nums">0</strong>
-            </div>
-            <div class="mini-kpi">
-              <span class="mini-kpi-label">Diproses Tim BPKH</span>
-              <strong id="med-count-3" class="mini-kpi-val tabular-nums">0</strong>
-            </div>
-            <div class="mini-kpi">
-              <span class="mini-kpi-label">Selesai</span>
-              <strong id="med-count-4" class="mini-kpi-val tabular-nums">0</strong>
-            </div>
+            <div class="mini-kpi"><span class="mini-kpi-label">Menunggu Ketua</span><strong id="med-count-1" class="mini-kpi-val tabular-nums">0</strong></div>
+            <div class="mini-kpi"><span class="mini-kpi-label">Mediasi Pimpinan</span><strong id="med-count-2" class="mini-kpi-val tabular-nums">0</strong></div>
+            <div class="mini-kpi"><span class="mini-kpi-label">Eskalasi &amp; BPKH</span><strong id="med-count-3" class="mini-kpi-val tabular-nums">0</strong></div>
+            <div class="mini-kpi"><span class="mini-kpi-label">Selesai</span><strong id="med-count-4" class="mini-kpi-val tabular-nums">0</strong></div>
           </div>
 
           <div class="toolbar">
@@ -615,40 +511,40 @@
               </select>
               <select id="med-filter-status" class="select-control">
                 <option value="all">Semua Tahap</option>
-                <option value="Diajukan ke Sekretaris">Diajukan ke Sekretaris</option>
-                <option value="Disposisi Sekretaris ke BPKH">Disposisi Sekretaris ke BPKH</option>
-                <option value="Diproses Tim BPKH">Diproses Tim BPKH</option>
+                <option value="Menunggu Keputusan Ketua">Menunggu Keputusan Ketua</option>
+                <option value="Mediasi Pimpinan">Mediasi Pimpinan</option>
+                <option value="Eskalasi BPKH">Eskalasi BPKH</option>
+                <option value="Diproses BPKH">Diproses BPKH</option>
                 <option value="Selesai">Selesai</option>
               </select>
             </div>
-            <button type="button" id="btn-open-add-mediasi" class="btn-primary">+ Ajukan Kasus Baru</button>
+            <button type="button" id="btn-open-add-mediasi" class="btn-primary">+ Input Surat Mediasi / Hukum (Luar Web / Kantor)</button>
           </div>
-
           <div id="mediasi-list" class="cases-grid"></div>
         </section>
 
-        <!-- ==================== VIEW: DIKLAT & SOSIALISASI ==================== -->
+        <!-- ==================== VIEW: DIKLAT & LEMBAGA TEKNIS ==================== -->
         <section id="view-diklat" class="view-section">
           <div class="toolbar">
             <div class="toolbar-filters">
               <input id="diklat-search" type="search" class="input-control" placeholder="Cari judul kegiatan atau pemateri…" />
               <select id="diklat-filter-unit" class="select-control">
-                <option value="all">Semua Unit</option>
+                <option value="all">Semua Lembaga</option>
                 <option value="LAPENKOPDA">LAPENKOPDA</option>
                 <option value="BKWK">BKWK</option>
-                <option value="Advokasi & Kebijakan">Advokasi &amp; Kebijakan</option>
+                <option value="BKPK">BKPK (Badan Komunikasi Pemuda Koperasi)</option>
               </select>
             </div>
-            <button type="button" id="btn-open-add-diklat" class="btn-primary">+ Tambah Agenda Diklat</button>
+            <button type="button" id="btn-open-add-diklat" class="btn-primary">+ Input Agenda (Luar Web / Rakerda)</button>
           </div>
           <div id="diklat-list" class="cards-grid"></div>
         </section>
 
-        <!-- ==================== VIEW: KEUANGAN SEDERHANA (NERACA & LRA) ==================== -->
+        <!-- ==================== VIEW: KEUANGAN (NERACA, LRA & 3 JENIS IURAN) ==================== -->
         <section id="view-keuangan" class="view-section">
           <div class="print-only-header">
-            <h2>Laporan Keuangan Sederhana — DEKOPINDA Kabupaten Bandung</h2>
-            <p id="print-date-subtitle">Ringkasan Neraca &amp; Laporan Realisasi Anggaran (LRA)</p>
+            <h2>Laporan Keuangan, Neraca &amp; Iuran — DEKOPINDA Kabupaten Bandung</h2>
+            <p id="print-date-subtitle">Ringkasan Neraca, LRA &amp; Iuran Anggota</p>
           </div>
 
           <div class="neraca-grid">
@@ -660,27 +556,56 @@
             <article class="kpi-card">
               <span class="kpi-label">Total Utang (Kewajiban)</span>
               <div id="keu-total-utang" class="kpi-value kpi-value-sm tabular-nums">Rp 0</div>
-              <span class="kpi-meta">Kewajiban operasional &amp; cadangan kegiatan</span>
+              <span class="kpi-meta">Kewajiban operasional &amp; dana titipan</span>
             </article>
             <article class="kpi-card">
-              <span class="kpi-label">Akumulasi Modal Anggota</span>
+              <span class="kpi-label">Akumulasi Modal &amp; Iuran</span>
               <div id="keu-total-modal" class="kpi-value kpi-value-sm tabular-nums">Rp 0</div>
-              <span class="kpi-meta">Simpanan pokok, wajib, &amp; cadangan umum</span>
+              <span class="kpi-meta">Simpanan, iuran wajib, pendidikan &amp; DPDK</span>
             </article>
           </div>
 
           <div class="balance-row">
-            <div class="balance-formula">
-              Persamaan Neraca: <strong id="keu-balance-formula" class="tabular-nums">Harta Rp 0 = Utang Rp 0 + Modal Rp 0</strong>
-            </div>
+            <div class="balance-formula">Persamaan Neraca: <strong id="keu-balance-formula" class="tabular-nums">-</strong></div>
             <span id="keu-balance-badge" class="status-badge status-success">Seimbang (Balance)</span>
+          </div>
+
+          <!-- Pantauan 3 Jenis Iuran Bulanan (Januari - Desember) -->
+          <div class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Pantauan 3 Jenis Iuran Anggota (Januari s.d. Desember)</h2>
+                <p class="card-desc">Iuran Wajib, Dana Pendidikan, DPDK &amp; verifikasi bukti transfer anggota.</p>
+              </div>
+              <div class="toolbar-actions">
+                <button type="button" id="btn-export-iuran" class="btn-secondary">Export CSV Iuran</button>
+                <button type="button" id="btn-open-add-iuran" class="btn-primary">+ Catat Iuran (Kantor / Tunai / WA)</button>
+              </div>
+            </div>
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Koperasi</th>
+                    <th>Jenis Iuran</th>
+                    <th>Bulan</th>
+                    <th>Tanggal Bayar</th>
+                    <th>Bukti Transfer</th>
+                    <th>Status</th>
+                    <th class="num-col">Nominal (Rp)</th>
+                    <th class="action-col">Aksi</th>
+                  </tr>
+                </thead>
+                <tbody id="iuran-tbody"></tbody>
+              </table>
+            </div>
           </div>
 
           <div class="card">
             <div class="card-header">
               <div>
                 <h2 class="card-title">Grafik Perbandingan LRA</h2>
-                <p class="card-desc">Realisasi anggaran tahun lalu dibanding rencana anggaran tahun depan.</p>
+                <p class="card-desc">Realisasi tahun lalu dibanding rencana anggaran tahun depan.</p>
               </div>
             </div>
             <div id="chart-lra-comparison" class="chart-container"></div>
@@ -693,9 +618,9 @@
               <button type="button" class="tab-btn" data-keu-filter="LRA">LRA</button>
             </div>
             <div class="toolbar-actions">
-              <button type="button" id="btn-print-keuangan" class="btn-secondary">Cetak Laporan</button>
+              <button type="button" id="btn-print-keuangan" class="btn-secondary">Cetak / Simpan PDF</button>
               <button type="button" id="btn-export-keuangan" class="btn-secondary">Export CSV</button>
-              <button type="button" id="btn-open-add-keuangan" class="btn-primary">+ Tambah Data</button>
+              <button type="button" id="btn-open-add-keuangan" class="btn-primary">+ Tambah Neraca / LRA</button>
             </div>
           </div>
 
@@ -707,8 +632,8 @@
                     <th>Kelompok</th>
                     <th>Jenis Catatan</th>
                     <th>Nama Item</th>
+                    <th>Keterangan</th>
                     <th>Tanggal</th>
-                    <th>Dicatat Oleh</th>
                     <th class="num-col">Nominal (Rp)</th>
                   </tr>
                 </thead>
@@ -720,42 +645,72 @@
 
         <!-- ==================== VIEW: DIREKTORI USAHA JUK ==================== -->
         <section id="view-juk" class="view-section">
+          <div class="balance-row">
+            <div class="balance-formula">Peran JUK: <strong>Fasilitasi Kemitraan Usaha Antarkoperasi (Non-Transaksi)</strong> &mdash; DEKOPINDA bukan lembaga usaha dan tidak memungut/menjalankan transaksi jual beli.</div>
+            <span class="status-badge status-info">Non-Transaksi</span>
+          </div>
           <div class="toolbar">
             <div class="toolbar-filters">
               <input id="juk-search" type="search" class="input-control" placeholder="Cari produk, komoditas, atau koperasi…" />
               <select id="juk-filter-sektor" class="select-control">
                 <option value="all">Semua Sektor</option>
-                <option value="Agribisnis & Pangan">Agribisnis &amp; Pangan</option>
-                <option value="Produk Olahan & UMKM">Produk Olahan &amp; UMKM</option>
-                <option value="Ritel & Kebutuhan Pokok">Ritel &amp; Kebutuhan Pokok</option>
-                <option value="Jasa & Pembiayaan">Jasa &amp; Pembiayaan</option>
+                <option value="Simpan Pinjam">Simpan Pinjam</option>
+                <option value="Konsumen">Konsumen</option>
+                <option value="Produsen">Produsen</option>
+                <option value="Jasa">Jasa</option>
               </select>
             </div>
-            <button type="button" id="btn-open-add-juk" class="btn-primary">+ Tambah Listing JUK</button>
+            <button type="button" id="btn-open-add-juk" class="btn-primary">+ Input Katalog / Kemitraan (Luar Web / Mitra Eksternal)</button>
           </div>
           <div id="juk-list" class="cards-grid"></div>
         </section>
 
-        <!-- ==================== ANGGOTA 1: PROFIL KOPERASI SAYA ==================== -->
+        <!-- ==================== ANGGOTA 1: PROFIL & IURAN SAYA ==================== -->
         <section id="view-anggota-profil" class="view-section">
           <div class="card">
             <div class="card-header">
               <div>
                 <h2 id="anggota-profil-nama" class="card-title">Profil Koperasi</h2>
-                <p class="card-desc">Data resmi keanggotaan yang tercatat pada database DEKOPINDA Kabupaten Bandung.</p>
+                <p class="card-desc">Data resmi keanggotaan yang tercatat di DEKOPINDA Kabupaten Bandung.</p>
               </div>
-              <span id="anggota-profil-status-rat" class="status-badge status-info">-</span>
+              <div class="toolbar-actions">
+                <span id="anggota-profil-status-rat" class="status-badge status-info">-</span>
+                <button type="button" id="btn-anggota-edit-profil" class="btn-secondary-sm">Edit Profil &amp; Legalitas</button>
+              </div>
             </div>
             <dl id="anggota-profil-dl" class="profile-grid"></dl>
+          </div>
+
+          <div class="card table-card">
+            <div class="card-header" style="padding: 16px 20px 0;">
+              <div>
+                <h2 class="card-title">Tagihan &amp; Riwayat Setoran Iuran Koperasi Saya</h2>
+                <p class="card-desc">Unggah bukti transfer Iuran Wajib, Dana Pendidikan, atau DPDK untuk diverifikasi Bendahara.</p>
+              </div>
+              <button type="button" id="btn-anggota-add-iuran" class="btn-primary">+ Kirim Bukti Iuran</button>
+            </div>
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Jenis Iuran</th>
+                    <th>Bulan</th>
+                    <th>Tanggal Bayar</th>
+                    <th>Bukti Transfer</th>
+                    <th>Status</th>
+                    <th class="num-col">Nominal (Rp)</th>
+                  </tr>
+                </thead>
+                <tbody id="anggota-iuran-tbody"></tbody>
+              </table>
+            </div>
           </div>
         </section>
 
         <!-- ==================== ANGGOTA 2: KIRIM UNDANGAN RAT ==================== -->
         <section id="view-anggota-rat" class="view-section">
           <div class="toolbar">
-            <div>
-              <p class="card-desc">Kirim undangan Rapat Anggota Tahunan secara online dan pantau jadwal kehadiran pengurus DEKOPINDA.</p>
-            </div>
+            <div><p class="card-desc">Ajukan surat undangan RAT melalui Web Online beserta file laporan RAT (PDF/Word). Tanggal RAT ditetapkan oleh koperasi.</p></div>
             <button type="button" id="btn-anggota-add-rat" class="btn-primary">+ Kirim Undangan RAT</button>
           </div>
           <div class="card table-card">
@@ -763,8 +718,8 @@
               <table class="data-table">
                 <thead>
                   <tr>
-                    <th>Nomor Surat</th>
-                    <th>Tanggal &amp; Jam</th>
+                    <th>Nomor Surat &amp; Laporan</th>
+                    <th>Tanggal &amp; Waktu</th>
                     <th>Lokasi</th>
                     <th>Pengurus Pendamping</th>
                     <th>Status</th>
@@ -779,9 +734,7 @@
         <!-- ==================== ANGGOTA 3: MEDIASI & BANTUAN HUKUM ==================== -->
         <section id="view-anggota-mediasi" class="view-section">
           <div class="toolbar">
-            <div>
-              <p class="card-desc">Ajukan layanan mediasi konflik atau bantuan hukum dan pantau progres 4 tahap hingga selesai.</p>
-            </div>
+            <div><p class="card-desc">Ajukan permohonan bantuan hukum atau mediasi konflik (pelapor wajib Pengurus Koperasi).</p></div>
             <button type="button" id="btn-anggota-add-mediasi" class="btn-primary">+ Ajukan Mediasi / Bantuan Hukum</button>
           </div>
           <div id="anggota-mediasi-list" class="cases-grid"></div>
@@ -793,7 +746,7 @@
             <div class="card-header">
               <div>
                 <h2 class="card-title">Agenda Diklat Anggota</h2>
-                <p class="card-desc">Daftarkan pengurus atau anggota koperasi Anda ke pelatihan LAPENKOPDA, BKWK, dan Advokasi.</p>
+                <p class="card-desc">Daftar pelatihan yang tersedia. Data peserta dari koperasi lain dirahasiakan.</p>
               </div>
             </div>
             <div id="anggota-diklat-list" class="cards-grid"></div>
@@ -802,10 +755,10 @@
           <div class="card">
             <div class="card-header">
               <div>
-                <h2 class="card-title">Direktori Usaha JUK (Kemitraan Antarkoperasi)</h2>
-                <p class="card-desc">Lihat katalog potensi produk dan layanan dari sesama koperasi binaan Kabupaten Bandung.</p>
+                <h2 class="card-title">Direktori Usaha JUK (Milik Koperasi Anggota)</h2>
+                <p class="card-desc">Katalog usaha milik koperasi binaan untuk kemitraan antarkoperasi.</p>
               </div>
-              <button type="button" id="btn-anggota-add-juk" class="btn-secondary">+ Tambah Usaha Saya</button>
+              <button type="button" id="btn-anggota-add-juk" class="btn-secondary">+ Daftarkan Usaha Koperasi</button>
             </div>
             <div id="anggota-juk-list" class="cards-grid"></div>
           </div>
@@ -814,31 +767,59 @@
     </div>
   </div>
 
-  <!-- ==================== MODAL: DAFTAR KOPERASI BARU (PUBLIK DARI LOGIN) ==================== -->
+  <!-- ==================== MODAL: KONFIRMASI LOGOUT DARI LOGO ==================== -->
+  <div id="modal-confirm-logout" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-logout-title" hidden>
+    <div class="modal-card modal-card-sm">
+      <div class="modal-header">
+        <div>
+          <h2 id="modal-logout-title" class="modal-title">Keluar dari SIM-DEKOPINDA?</h2>
+          <p class="modal-subtitle">Anda akan kembali ke halaman Login Terpadu.</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="modal-confirm-logout" aria-label="Tutup">&times;</button>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn-secondary" data-close-modal="modal-confirm-logout">Batal</button>
+        <button type="button" id="btn-confirm-logout-yes" class="btn-primary">Ya, Keluar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: DAFTAR KOPERASI BARU (PUBLIK) ==================== -->
   <div id="modal-public-register" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-pubreg-title" hidden>
     <div class="modal-card">
       <div class="modal-header">
         <div>
           <h2 id="modal-pubreg-title" class="modal-title">Daftar Koperasi Baru</h2>
-          <p class="modal-subtitle">Pengajuan Anda masuk ke antrean <strong>Menunggu Verifikasi</strong> untuk diperiksa Admin DEKOPINDA.</p>
+          <p class="modal-subtitle">Masuk ke antrean <strong>Menunggu Verifikasi</strong> Sekretariat DEKOPINDA.</p>
         </div>
         <button type="button" class="icon-btn" data-close-modal="modal-public-register" aria-label="Tutup">&times;</button>
       </div>
       <form id="form-public-register" novalidate>
         <div class="form-grid">
           <div class="form-field form-span-2">
-            <label class="field-label" for="pub-nama">Nama Koperasi (Huruf Saja) <span class="req">*</span></label>
-            <input id="pub-nama" name="nama" type="text" class="input-control" placeholder="Contoh: Koperasi Karya Tani Banjaran" data-validate="letters" data-minlen="4" required />
+            <label class="field-label" for="pub-nama">Nama Koperasi <span class="req">*</span></label>
+            <input id="pub-nama" name="nama" type="text" class="input-control" data-validate="orgname" data-minlen="4" required />
             <div class="field-error" aria-live="polite"></div>
           </div>
           <div class="form-field">
             <label class="field-label" for="pub-badan-hukum">Nomor Badan Hukum <span class="req">*</span></label>
-            <input id="pub-badan-hukum" name="badanHukum" type="text" inputmode="numeric" class="input-control" placeholder="Contoh: 32042026301" data-validate="numeric" data-minlen="6" data-maxlen="16" required />
+            <input id="pub-badan-hukum" name="badanHukum" type="text" inputmode="numeric" class="input-control" data-validate="numeric" data-minlen="6" data-maxlen="16" required />
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+          <div class="form-field form-span-2">
+            <label class="field-label" for="pub-bukti-bh">Upload Dokumen Legalitas / Surat Badan Hukum (PDF/Word/Gambar) <span class="req">*</span></label>
+            <input id="pub-bukti-bh" name="buktiBadanHukum" type="file" class="file-input-control" accept=".pdf,.doc,.docx,image/*" required />
+            <div id="pub-bukti-bh-preview" class="file-preview-box" hidden></div>
             <div class="field-error" aria-live="polite"></div>
           </div>
           <div class="form-field">
             <label class="field-label" for="pub-tahun">Tahun Berdiri <span class="req">*</span></label>
-            <input id="pub-tahun" name="tahunBerdiri" type="text" inputmode="numeric" class="input-control" placeholder="Contoh: 2024" data-validate="numeric" data-minlen="4" data-maxlen="4" data-minval="1947" data-maxval="2026" required />
+            <input id="pub-tahun" name="tahunBerdiri" type="text" inputmode="numeric" class="input-control" data-validate="numeric" data-minlen="4" data-maxlen="4" data-minval="1947" data-maxval="2026" required />
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+          <div class="form-field">
+            <label class="field-label" for="pub-jenis">Jenis Koperasi (UU 25/1992) <span class="req">*</span></label>
+            <select id="pub-jenis" name="jenis" class="select-control" required></select>
             <div class="field-error" aria-live="polite"></div>
           </div>
           <div class="form-field">
@@ -847,28 +828,28 @@
             <div class="field-error" aria-live="polite"></div>
           </div>
           <div class="form-field">
-            <label class="field-label" for="pub-jenis">Jenis Koperasi <span class="req">*</span></label>
-            <select id="pub-jenis" name="jenis" class="select-control" required></select>
+            <label class="field-label" for="pub-desa">Desa / Kelurahan <span class="req">*</span></label>
+            <input id="pub-desa" name="desaKelurahan" type="text" class="input-control" placeholder="Contoh: Lengkong" data-validate="letters" data-minlen="3" required />
             <div class="field-error" aria-live="polite"></div>
           </div>
           <div class="form-field">
             <label class="field-label" for="pub-ketua">Nama Ketua (Huruf Saja) <span class="req">*</span></label>
-            <input id="pub-ketua" name="ketua" type="text" class="input-control" placeholder="Contoh: Deden Kurniawan" data-validate="letters" data-minlen="3" required />
+            <input id="pub-ketua" name="ketua" type="text" class="input-control" data-validate="letters" data-minlen="3" required />
             <div class="field-error" aria-live="polite"></div>
           </div>
           <div class="form-field">
             <label class="field-label" for="pub-telepon">Nomor Telepon / WA <span class="req">*</span></label>
-            <input id="pub-telepon" name="telepon" type="text" inputmode="numeric" class="input-control" placeholder="Contoh: 081234567890" data-validate="numeric" data-minlen="10" data-maxlen="14" required />
+            <input id="pub-telepon" name="telepon" type="text" inputmode="numeric" class="input-control" data-validate="numeric" data-minlen="10" data-maxlen="14" required />
             <div class="field-error" aria-live="polite"></div>
           </div>
           <div class="form-field">
             <label class="field-label" for="pub-anggota">Jumlah Anggota <span class="req">*</span></label>
-            <input id="pub-anggota" name="jumlahAnggota" type="text" inputmode="numeric" class="input-control" placeholder="Contoh: 45" data-validate="numeric" data-minval="1" data-maxval="50000" required />
+            <input id="pub-anggota" name="jumlahAnggota" type="text" inputmode="numeric" class="input-control" data-validate="numeric" data-minval="1" data-maxval="50000" required />
             <div class="field-error" aria-live="polite"></div>
           </div>
-          <div class="form-field form-span-2">
+          <div class="form-field">
             <label class="field-label" for="pub-alamat">Alamat Kantor <span class="req">*</span></label>
-            <input id="pub-alamat" name="alamat" type="text" class="input-control" placeholder="Contoh: Jl. Raya Banjaran No. 25 Kab. Bandung" data-validate="text" data-minlen="6" required />
+            <input id="pub-alamat" name="alamat" type="text" class="input-control" data-validate="text" data-minlen="6" required />
             <div class="field-error" aria-live="polite"></div>
           </div>
         </div>
@@ -886,7 +867,7 @@
       <div class="modal-header">
         <div>
           <h2 id="modal-kop-title" class="modal-title">Tambah Koperasi Baru</h2>
-          <p class="modal-subtitle">Data langsung masuk status Aktif melalui Sekretariat DEKOPINDA.</p>
+          <p class="modal-subtitle">Data langsung aktif melalui Sekretariat DEKOPINDA.</p>
         </div>
         <button type="button" class="icon-btn" data-close-modal="modal-koperasi" aria-label="Tutup">&times;</button>
       </div>
@@ -894,13 +875,19 @@
         <input type="hidden" id="kop-edit-id" value="" />
         <div class="form-grid">
           <div class="form-field form-span-2">
-            <label class="field-label" for="kop-nama">Nama Koperasi (Huruf Saja) <span class="req">*</span></label>
-            <input id="kop-nama" name="nama" type="text" class="input-control" data-validate="letters" data-minlen="4" required />
+            <label class="field-label" for="kop-nama">Nama Koperasi <span class="req">*</span></label>
+            <input id="kop-nama" name="nama" type="text" class="input-control" data-validate="orgname" data-minlen="4" required />
             <div class="field-error" aria-live="polite"></div>
           </div>
           <div class="form-field">
             <label class="field-label" for="kop-badan-hukum">Nomor Badan Hukum <span class="req">*</span></label>
             <input id="kop-badan-hukum" name="badanHukum" type="text" inputmode="numeric" class="input-control" data-validate="numeric" data-minlen="6" data-maxlen="16" required />
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+          <div class="form-field form-span-2">
+            <label class="field-label" for="kop-bukti-bh">Upload Dokumen Legalitas / Surat Badan Hukum (PDF/Word/Gambar) <span id="kop-bukti-req" class="req">*</span></label>
+            <input id="kop-bukti-bh" name="buktiBadanHukum" type="file" class="file-input-control" accept=".pdf,.doc,.docx,image/*" required />
+            <div id="kop-bukti-bh-preview" class="file-preview-box" hidden></div>
             <div class="field-error" aria-live="polite"></div>
           </div>
           <div class="form-field">
@@ -909,13 +896,18 @@
             <div class="field-error" aria-live="polite"></div>
           </div>
           <div class="form-field">
+            <label class="field-label" for="kop-jenis">Jenis Koperasi <span class="req">*</span></label>
+            <select id="kop-jenis" name="jenis" class="select-control" required></select>
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+          <div class="form-field">
             <label class="field-label" for="kop-kecamatan">Kecamatan <span class="req">*</span></label>
             <select id="kop-kecamatan" name="kecamatan" class="select-control" required></select>
             <div class="field-error" aria-live="polite"></div>
           </div>
           <div class="form-field">
-            <label class="field-label" for="kop-jenis">Jenis Koperasi <span class="req">*</span></label>
-            <select id="kop-jenis" name="jenis" class="select-control" required></select>
+            <label class="field-label" for="kop-desa">Desa / Kelurahan (Opsional)</label>
+            <input id="kop-desa" name="desaKelurahan" type="text" class="input-control" placeholder="Opsional (isi - jika belum tercantum)" data-validate="text" />
             <div class="field-error" aria-live="polite"></div>
           </div>
           <div class="form-field">
@@ -933,12 +925,29 @@
             <input id="kop-anggota" name="jumlahAnggota" type="text" inputmode="numeric" class="input-control" data-validate="numeric" data-minval="1" data-maxval="50000" required />
             <div class="field-error" aria-live="polite"></div>
           </div>
-          <div class="form-field">
+          <div id="kop-status-rat-wrap" class="form-field">
             <label class="field-label" for="kop-status-rat">Status RAT <span class="req">*</span></label>
             <select id="kop-status-rat" name="statusRAT" class="select-control" required>
               <option value="Belum RAT">Belum RAT</option>
               <option value="Terjadwal">Terjadwal</option>
               <option value="Sudah RAT">Sudah RAT</option>
+            </select>
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+          <div id="kop-status-ver-wrap" class="form-field">
+            <label class="field-label" for="kop-status-verifikasi">Status Keanggotaan <span class="req">*</span></label>
+            <select id="kop-status-verifikasi" name="statusVerifikasi" class="select-control" required>
+              <option value="Aktif">Aktif</option>
+              <option value="Tidak Aktif">Tidak Aktif</option>
+            </select>
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+          <div id="kop-sumber-wrap" class="form-field form-span-2">
+            <label class="field-label" for="kop-sumber">Sumber Pendaftaran Kantor <span class="req">*</span></label>
+            <select id="kop-sumber" name="sumberDaftar" class="select-control" required>
+              <option value="Datang ke Kantor">Datang ke Kantor</option>
+              <option value="WhatsApp">WhatsApp</option>
+              <option value="Papan Anggota">Papan Anggota</option>
             </select>
             <div class="field-error" aria-live="polite"></div>
           </div>
@@ -956,13 +965,13 @@
     </div>
   </div>
 
-  <!-- ==================== MODAL: INPUT UNDANGAN RAT & SURAT ==================== -->
+  <!-- ==================== MODAL: INPUT UNDANGAN RAT & FILE LAPORAN ==================== -->
   <div id="modal-rat" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-rat-title" hidden>
     <div class="modal-card">
       <div class="modal-header">
         <div>
-          <h2 id="modal-rat-title" class="modal-title">Input Undangan &amp; Buku Agenda RAT</h2>
-          <p class="modal-subtitle">Catat nomor surat, sumber berkas, dan jadwal pelaksanaan RAT.</p>
+          <h2 id="modal-rat-title" class="modal-title">Input Undangan &amp; Laporan RAT</h2>
+          <p class="modal-subtitle">Otomatis masuk ke akun Ketua. Tanggal RAT ditetapkan oleh koperasi.</p>
         </div>
         <button type="button" class="icon-btn" data-close-modal="modal-rat" aria-label="Tutup">&times;</button>
       </div>
@@ -974,15 +983,14 @@
             <div class="field-error" aria-live="polite"></div>
           </div>
           <div class="form-field">
-            <label class="field-label" for="rat-nomor-surat">Nomor Surat <span class="req">*</span></label>
-            <input id="rat-nomor-surat" name="nomorSurat" type="text" class="input-control" placeholder="Contoh: 045/UND-RAT/XII/2026" data-validate="text" data-minlen="3" required />
+            <label class="field-label" for="rat-nomor-surat">Nomor Surat Undangan <span class="req">*</span></label>
+            <input id="rat-nomor-surat" name="nomorSurat" type="text" class="input-control" placeholder="045/UND-RAT/III/2026" data-validate="text" data-minlen="3" required />
             <div class="field-error" aria-live="polite"></div>
           </div>
           <div id="rat-sumber-wrap" class="form-field">
-            <label class="field-label" for="rat-sumber">Sumber Berkas <span class="req">*</span></label>
+            <label class="field-label" for="rat-sumber">Sumber Berkas (Luar Web) <span class="req">*</span></label>
             <select id="rat-sumber" name="sumberBerkas" class="select-control" required>
-              <option value="Web Online">Web Online</option>
-              <option value="Inking System / Fisik">Inking System / Fisik</option>
+              <option value="Surat Fisik / Kantor">Surat Fisik / Kantor</option>
               <option value="WhatsApp">WhatsApp</option>
             </select>
             <div class="field-error" aria-live="polite"></div>
@@ -998,13 +1006,14 @@
             <div class="field-error" aria-live="polite"></div>
           </div>
           <div class="form-field form-span-2">
-            <label class="field-label" for="rat-lokasi">Lokasi Acara RAT <span class="req">*</span></label>
-            <input id="rat-lokasi" name="lokasi" type="text" class="input-control" placeholder="Contoh: Aula Kantor Koperasi Soreang" data-validate="text" data-minlen="5" required />
+            <label class="field-label" for="rat-file">Upload File Laporan RAT (PDF / Word / Gambar) <span id="rat-file-req" class="req">*</span></label>
+            <input id="rat-file" name="fileLaporan" type="file" class="file-input-control" accept=".pdf,.doc,.docx,image/*" />
+            <div id="rat-file-preview" class="file-preview-box" hidden></div>
             <div class="field-error" aria-live="polite"></div>
           </div>
-          <div id="rat-pengurus-wrap" class="form-field form-span-2">
-            <label class="field-label" for="rat-pengurus">Pengurus DEKOPINDA yang Hadir <span class="req">*</span></label>
-            <select id="rat-pengurus" name="pengurusHadir" class="select-control" required></select>
+          <div class="form-field form-span-2">
+            <label class="field-label" for="rat-lokasi">Lokasi Acara RAT <span class="req">*</span></label>
+            <input id="rat-lokasi" name="lokasi" type="text" class="input-control" data-validate="text" data-minlen="5" required />
             <div class="field-error" aria-live="polite"></div>
           </div>
         </div>
@@ -1022,7 +1031,7 @@
       <div class="modal-header">
         <div>
           <h2 id="modal-med-title" class="modal-title">Pengajuan Mediasi / Bantuan Hukum</h2>
-          <p class="modal-subtitle">Pengajuan otomatis diterbitkan nomor tiket dan masuk tahap <strong>Diajukan ke Sekretaris</strong>.</p>
+          <p class="modal-subtitle">Pelapor wajib <strong>Pengurus Koperasi</strong>. Pengajuan otomatis masuk ke Ketua.</p>
         </div>
         <button type="button" class="icon-btn" data-close-modal="modal-mediasi" aria-label="Tutup">&times;</button>
       </div>
@@ -1041,12 +1050,25 @@
             </select>
             <div class="field-error" aria-live="polite"></div>
           </div>
+          <div id="med-sumber-wrap" class="form-field">
+            <label class="field-label" for="med-sumber">Sumber Surat (Luar Web) <span class="req">*</span></label>
+            <select id="med-sumber" name="sumberBerkas" class="select-control" required>
+              <option value="Surat Fisik / Kantor">Surat Fisik / Kantor</option>
+              <option value="WhatsApp">WhatsApp</option>
+            </select>
+            <div class="field-error" aria-live="polite"></div>
+          </div>
           <div class="form-field">
             <label class="field-label" for="med-pelapor">Nama Pelapor (Huruf Saja) <span class="req">*</span></label>
             <input id="med-pelapor" name="pelapor" type="text" class="input-control" data-validate="letters" data-minlen="3" required />
             <div class="field-error" aria-live="polite"></div>
           </div>
-          <div class="form-field form-span-2">
+          <div class="form-field">
+            <label class="field-label" for="med-jabatan">Jabatan Pelapor di Koperasi <span class="req">*</span></label>
+            <input id="med-jabatan" name="jabatanPelapor" type="text" class="input-control" placeholder="Contoh: Ketua / Sekretaris Koperasi" data-validate="text" data-minlen="3" required />
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+          <div class="form-field">
             <label class="field-label" for="med-telepon">Nomor Telepon Pelapor <span class="req">*</span></label>
             <input id="med-telepon" name="telepon" type="text" inputmode="numeric" class="input-control" data-validate="numeric" data-minlen="10" data-maxlen="14" required />
             <div class="field-error" aria-live="polite"></div>
@@ -1054,6 +1076,12 @@
           <div class="form-field form-span-2">
             <label class="field-label" for="med-ringkasan">Ringkasan Permasalahan <span class="req">*</span></label>
             <textarea id="med-ringkasan" name="ringkasan" rows="3" class="input-control" data-validate="text" data-minlen="12" required></textarea>
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+          <div class="form-field form-span-2">
+            <label class="field-label" for="med-file">Upload Berkas Pendukung / Permohonan (PDF/Word/Gambar) <span class="req">*</span></label>
+            <input id="med-file" name="filePengajuan" type="file" class="file-input-control" accept=".pdf,.doc,.docx,image/*" required />
+            <div id="med-file-preview" class="file-preview-box" hidden></div>
             <div class="field-error" aria-live="polite"></div>
           </div>
         </div>
@@ -1065,52 +1093,33 @@
     </div>
   </div>
 
-  <!-- ==================== MODAL: DISPOSISI SEKRETARIS KE BPKH ==================== -->
-  <div id="modal-disposisi" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-disp-title" hidden>
+  <!-- ==================== MODAL: PROGRES LAPANGAN MEDIASI / BPKH (SEKRETARIAT) ==================== -->
+  <div id="modal-sek-mediasi" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-sek-med-title" hidden>
     <div class="modal-card modal-card-sm">
       <div class="modal-header">
         <div>
-          <h2 id="modal-disp-title" class="modal-title">Disposisi ke BPKH (Pak Saefudin)</h2>
-          <p id="modal-disp-subtitle" class="modal-subtitle">Wewenang khusus Sekretaris DEKOPINDA.</p>
+          <h2 id="modal-sek-med-title" class="modal-title">Catat Progres Lapangan</h2>
+          <p id="modal-sek-med-subtitle" class="modal-subtitle">Diinput oleh Sekretariat berdasarkan laporan Pimpinan / BPKH.</p>
         </div>
-        <button type="button" class="icon-btn" data-close-modal="modal-disposisi" aria-label="Tutup">&times;</button>
+        <button type="button" class="icon-btn" data-close-modal="modal-sek-mediasi" aria-label="Tutup">&times;</button>
       </div>
-      <form id="form-disposisi" novalidate>
-        <input type="hidden" id="disp-case-id" value="" />
+      <form id="form-sek-mediasi" novalidate>
+        <input type="hidden" id="sek-med-id" value="" />
+        <input type="hidden" id="sek-med-next-status" value="" />
         <div class="form-field">
-          <label class="field-label" for="disp-catatan">Catatan Instruksi untuk Pak Saefudin (BPKH) <span class="req">*</span></label>
-          <textarea id="disp-catatan" name="catatanDisposisi" rows="4" class="input-control" placeholder="Tulis arahan tindak lanjut mediasi atau bantuan hukum…" data-validate="text" data-minlen="8" required></textarea>
+          <label class="field-label" for="sek-med-catatan">Catatan Progres / Hasil Mediasi <span class="req">*</span></label>
+          <textarea id="sek-med-catatan" name="catatanProgres" rows="4" class="input-control" data-validate="text" data-minlen="6" required></textarea>
+          <div class="field-error" aria-live="polite"></div>
+        </div>
+        <div id="sek-med-file-wrap" class="form-field" style="margin-top: 10px;">
+          <label class="field-label" for="sek-med-file" id="sek-med-file-label">Upload Berita Acara Penyelesaian (PDF/Word/Gambar)</label>
+          <input id="sek-med-file" name="fileHasil" type="file" class="file-input-control" accept=".pdf,.doc,.docx,image/*" />
+          <div id="sek-med-file-preview" class="file-preview-box" hidden></div>
           <div class="field-error" aria-live="polite"></div>
         </div>
         <div class="modal-footer">
-          <button type="button" class="btn-secondary" data-close-modal="modal-disposisi">Batal</button>
-          <button type="submit" class="btn-primary" disabled>Kirim Disposisi ke BPKH</button>
-        </div>
-      </form>
-    </div>
-  </div>
-
-  <!-- ==================== MODAL: TINDAK LANJUT BPKH (KHUSUS BIDANG / BPKH) ==================== -->
-  <div id="modal-progres-bpkh" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-prog-title" hidden>
-    <div class="modal-card modal-card-sm">
-      <div class="modal-header">
-        <div>
-          <h2 id="modal-prog-title" class="modal-title">Tindak Lanjut Tim BPKH</h2>
-          <p id="modal-prog-subtitle" class="modal-subtitle">Wewenang khusus Unsur Bidang &amp; Badan Khusus (BPKH).</p>
-        </div>
-        <button type="button" class="icon-btn" data-close-modal="modal-progres-bpkh" aria-label="Tutup">&times;</button>
-      </div>
-      <form id="form-progres-bpkh" novalidate>
-        <input type="hidden" id="prog-case-id" value="" />
-        <input type="hidden" id="prog-next-status" value="" />
-        <div class="form-field">
-          <label class="field-label" for="prog-catatan">Catatan Penanganan / Hasil Mediasi <span class="req">*</span></label>
-          <textarea id="prog-catatan" name="catatanProgres" rows="4" class="input-control" placeholder="Contoh: Rapat klarifikasi telah dijadwalkan atau berita acara kesepakatan sudah ditandatangani…" data-validate="text" data-minlen="6" required></textarea>
-          <div class="field-error" aria-live="polite"></div>
-        </div>
-        <div class="modal-footer">
-          <button type="button" class="btn-secondary" data-close-modal="modal-progres-bpkh">Batal</button>
-          <button type="submit" id="btn-prog-submit" class="btn-primary" disabled>Simpan Progres BPKH</button>
+          <button type="button" class="btn-secondary" data-close-modal="modal-sek-mediasi">Batal</button>
+          <button type="submit" id="btn-sek-med-submit" class="btn-primary" disabled>Simpan Progres</button>
         </div>
       </form>
     </div>
@@ -1121,8 +1130,8 @@
     <div class="modal-card">
       <div class="modal-header">
         <div>
-          <h2 id="modal-diklat-title" class="modal-title">Tambah Agenda Diklat &amp; Sosialisasi</h2>
-          <p class="modal-subtitle">Program LAPENKOPDA, BKWK, dan Advokasi &amp; Kebijakan.</p>
+          <h2 id="modal-diklat-title" class="modal-title">Input Usulan Agenda Kegiatan</h2>
+          <p class="modal-subtitle">Program LAPENKOPDA, BKWK &amp; BKPK (Badan Komunikasi Pemuda Koperasi).</p>
         </div>
         <button type="button" class="icon-btn" data-close-modal="modal-diklat" aria-label="Tutup">&times;</button>
       </div>
@@ -1133,12 +1142,12 @@
             <input id="dik-judul" name="judul" type="text" class="input-control" data-validate="text" data-minlen="6" required />
             <div class="field-error" aria-live="polite"></div>
           </div>
-          <div class="form-field">
-            <label class="field-label" for="dik-unit">Unit Penyelenggara <span class="req">*</span></label>
+          <div id="dik-unit-wrap" class="form-field">
+            <label class="field-label" for="dik-unit">Lembaga Penyelenggara <span class="req">*</span></label>
             <select id="dik-unit" name="unit" class="select-control" required>
               <option value="LAPENKOPDA">LAPENKOPDA</option>
               <option value="BKWK">BKWK</option>
-              <option value="Advokasi & Kebijakan">Advokasi &amp; Kebijakan</option>
+              <option value="BKPK">BKPK (Badan Komunikasi Pemuda Koperasi)</option>
             </select>
             <div class="field-error" aria-live="polite"></div>
           </div>
@@ -1158,8 +1167,19 @@
             <div class="field-error" aria-live="polite"></div>
           </div>
           <div class="form-field form-span-2">
+            <label class="field-label" for="dik-sasaran">Sasaran Peserta (Opsional)</label>
+            <input id="dik-sasaran" name="sasaran" type="text" class="input-control" placeholder="Contoh: Pengurus Koperasi / Siswa SMA, Mahasiswa &amp; Pemuda" data-validate="text" />
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+          <div class="form-field form-span-2">
             <label class="field-label" for="dik-lokasi">Lokasi Kegiatan <span class="req">*</span></label>
             <input id="dik-lokasi" name="lokasi" type="text" class="input-control" data-validate="text" data-minlen="5" required />
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+          <div class="form-field form-span-2">
+            <label class="field-label" for="dik-file">Upload Materi Diklat (PDF/Word/Gambar — Opsional)</label>
+            <input id="dik-file" name="fileMateri" type="file" class="file-input-control" accept=".pdf,.doc,.docx,image/*" />
+            <div id="dik-file-preview" class="file-preview-box" hidden></div>
             <div class="field-error" aria-live="polite"></div>
           </div>
         </div>
@@ -1171,13 +1191,13 @@
     </div>
   </div>
 
-  <!-- ==================== MODAL: PESERTA DIKLAT ==================== -->
+  <!-- ==================== MODAL: PESERTA DIKLAT (PRIVASI TERJAGA) ==================== -->
   <div id="modal-peserta" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-peserta-title" hidden>
     <div class="modal-card modal-card-wide">
       <div class="modal-header">
         <div>
           <h2 id="modal-peserta-title" class="modal-title">Daftar Peserta Diklat</h2>
-          <p id="modal-peserta-subtitle" class="modal-subtitle">Kelola atau daftarkan peserta kegiatan.</p>
+          <p id="modal-peserta-subtitle" class="modal-subtitle">Wajib NIK 16 digit.</p>
         </div>
         <button type="button" class="icon-btn" data-close-modal="modal-peserta" aria-label="Tutup">&times;</button>
       </div>
@@ -1188,9 +1208,10 @@
               <tr>
                 <th>No</th>
                 <th>Nama Peserta</th>
-                <th>NIK</th>
+                <th>NIK (16 Digit)</th>
                 <th>No. HP</th>
                 <th>Asal Koperasi</th>
+                <th>Status / Verifikasi</th>
               </tr>
             </thead>
             <tbody id="peserta-tbody"></tbody>
@@ -1198,7 +1219,7 @@
         </div>
         <form id="form-peserta" class="subform-box" novalidate>
           <input type="hidden" id="peserta-diklat-id" value="" />
-          <div class="subform-title">Daftarkan Peserta Baru</div>
+          <div class="subform-title" id="peserta-subform-title">+ Tambah Peserta (Input Kantor / WA)</div>
           <div class="form-grid">
             <div class="form-field">
               <label class="field-label" for="pes-nama">Nama Lengkap (Huruf Saja) <span class="req">*</span></label>
@@ -1216,8 +1237,13 @@
               <div class="field-error" aria-live="polite"></div>
             </div>
             <div id="pes-koperasi-wrap" class="form-field">
-              <label class="field-label" for="pes-koperasi">Asal Koperasi <span class="req">*</span></label>
+              <label class="field-label" for="pes-koperasi">Asal Koperasi / Instansi <span class="req">*</span></label>
               <select id="pes-koperasi" name="asalKoperasi" class="select-control" required></select>
+              <div class="field-error" aria-live="polite"></div>
+            </div>
+            <div id="pes-instansi-wrap" class="form-field form-span-2" hidden>
+              <label class="field-label" for="pes-instansi">Nama Sekolah / Kampus / Instansi Eksternal <span class="req">*</span></label>
+              <input id="pes-instansi" name="asalInstansi" type="text" class="input-control" placeholder="Contoh: SMAN 1 Soreang / Kampus Baleendah" data-validate="text" data-minlen="3" disabled />
               <div class="field-error" aria-live="polite"></div>
             </div>
           </div>
@@ -1229,13 +1255,13 @@
     </div>
   </div>
 
-  <!-- ==================== MODAL: TAMBAH DATA KEUANGAN (4 KOLOM SEDERHANA) ==================== -->
+  <!-- ==================== MODAL: TAMBAH NERACA / LRA ==================== -->
   <div id="modal-keuangan" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-keu-title" hidden>
     <div class="modal-card modal-card-sm">
       <div class="modal-header">
         <div>
-          <h2 id="modal-keu-title" class="modal-title">Tambah Data Keuangan</h2>
-          <p class="modal-subtitle">Catat pos Neraca atau Laporan Realisasi Anggaran (LRA).</p>
+          <h2 id="modal-keu-title" class="modal-title">Tambah Catatan Neraca / LRA</h2>
+          <p class="modal-subtitle">Lengkapi jenis, nama item, keterangan, nominal, dan tanggal.</p>
         </div>
         <button type="button" class="icon-btn" data-close-modal="modal-keuangan" aria-label="Tutup">&times;</button>
       </div>
@@ -1247,6 +1273,8 @@
               <option value="Harta (Aktiva)">Harta (Aktiva)</option>
               <option value="Utang (Kewajiban)">Utang (Kewajiban)</option>
               <option value="Modal Anggota">Modal Anggota</option>
+              <option value="Pemasukan Pembinaan">Pemasukan Pembinaan</option>
+              <option value="Belanja Pembinaan">Belanja Pembinaan</option>
               <option value="LRA - Realisasi Tahun Lalu">LRA - Realisasi Tahun Lalu</option>
               <option value="LRA - Rencana Tahun Depan">LRA - Rencana Tahun Depan</option>
             </select>
@@ -1254,12 +1282,17 @@
           </div>
           <div class="form-field form-span-2">
             <label class="field-label" for="keu-item">Nama Item <span class="req">*</span></label>
-            <input id="keu-item" name="namaItem" type="text" class="input-control" placeholder="Contoh: Kas Operasional Sekretariat" data-validate="text" data-minlen="4" required />
+            <input id="keu-item" name="namaItem" type="text" class="input-control" data-validate="text" data-minlen="4" required />
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+          <div class="form-field form-span-2">
+            <label class="field-label" for="keu-keterangan">Keterangan (termasuk rincian Utang)</label>
+            <input id="keu-keterangan" name="keterangan" type="text" class="input-control" placeholder="Contoh: Tagihan operasional triwulan IV" data-validate="text" />
             <div class="field-error" aria-live="polite"></div>
           </div>
           <div class="form-field">
             <label class="field-label" for="keu-nominal">Nominal (Rp) <span class="req">*</span></label>
-            <input id="keu-nominal" name="nominal" type="text" inputmode="numeric" class="input-control" placeholder="Contoh: 15000000" data-validate="numeric" data-minval="1000" data-maxval="100000000000" required />
+            <input id="keu-nominal" name="nominal" type="text" inputmode="numeric" class="input-control" data-validate="numeric" data-minval="1000" data-maxval="100000000000" required />
             <div class="field-error" aria-live="polite"></div>
           </div>
           <div class="form-field">
@@ -1276,13 +1309,74 @@
     </div>
   </div>
 
+  <!-- ==================== MODAL: CATAT 3 JENIS IURAN ANGGOTA ==================== -->
+  <div id="modal-iuran" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-iuran-title" hidden>
+    <div class="modal-card modal-card-sm">
+      <div class="modal-header">
+        <div>
+          <h2 id="modal-iuran-title" class="modal-title">Catat Setoran Iuran Anggota</h2>
+          <p class="modal-subtitle">Iuran Wajib, Dana Pendidikan, atau DPDK.</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="modal-iuran" aria-label="Tutup">&times;</button>
+      </div>
+      <form id="form-iuran" novalidate>
+        <div class="form-grid">
+          <div id="iur-koperasi-wrap" class="form-field form-span-2">
+            <label class="field-label" for="iur-koperasi-id">Koperasi Penyetor <span class="req">*</span></label>
+            <select id="iur-koperasi-id" name="koperasiId" class="select-control" required></select>
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+          <div class="form-field form-span-2">
+            <label class="field-label" for="iur-jenis">Jenis Iuran <span class="req">*</span></label>
+            <select id="iur-jenis" name="jenisIuran" class="select-control" required>
+              <option value="Iuran Wajib">Iuran Wajib</option>
+              <option value="Dana Pendidikan">Dana Pendidikan</option>
+              <option value="Dana Pembangunan Daerah Kerja (DPDK)">Dana Pembangunan Daerah Kerja (DPDK)</option>
+            </select>
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+          <div class="form-field">
+            <label class="field-label" for="iur-bulan">Bulan <span class="req">*</span></label>
+            <select id="iur-bulan" name="bulan" class="select-control" required></select>
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+          <div class="form-field">
+            <label class="field-label" for="iur-tanggal">Tanggal Bayar <span class="req">*</span></label>
+            <input id="iur-tanggal" name="tanggalBayar" type="date" class="input-control" required />
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+          <div class="form-field form-span-2">
+            <label class="field-label" for="iur-nominal">Nominal (Rp) <span class="req">*</span></label>
+            <input id="iur-nominal" name="nominal" type="text" inputmode="numeric" class="input-control" data-validate="numeric" data-minval="10000" data-maxval="1000000000" required />
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+          <div class="form-field form-span-2">
+            <label class="field-label" for="iur-catatan">Catatan Setoran (Opsional)</label>
+            <input id="iur-catatan" name="catatan" type="text" class="input-control" placeholder="Contoh: Transfer Bank BJB" data-validate="text" />
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+          <div class="form-field form-span-2">
+            <label class="field-label" for="iur-file">Upload Bukti Transfer / Setoran (PDF/Gambar) <span id="iur-file-req" class="req">*</span></label>
+            <input id="iur-file" name="buktiTransfer" type="file" class="file-input-control" accept=".pdf,.doc,.docx,image/*" />
+            <div id="iur-file-preview" class="file-preview-box" hidden></div>
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn-secondary" data-close-modal="modal-iuran">Batal</button>
+          <button type="submit" class="btn-primary" disabled>Simpan Setoran Iuran</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
   <!-- ==================== MODAL: TAMBAH LISTING JUK ==================== -->
   <div id="modal-juk" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-juk-title" hidden>
     <div class="modal-card">
       <div class="modal-header">
         <div>
           <h2 id="modal-juk-title" class="modal-title">Tambah Listing Direktori JUK</h2>
-          <p class="modal-subtitle">Tampilkan potensi produk atau jasa koperasi binaan untuk kemitraan.</p>
+          <p class="modal-subtitle">Usaha yang didaftarkan wajib usaha milik Koperasi Anggota.</p>
         </div>
         <button type="button" class="icon-btn" data-close-modal="modal-juk" aria-label="Tutup">&times;</button>
       </div>
@@ -1300,12 +1394,7 @@
           </div>
           <div class="form-field">
             <label class="field-label" for="juk-sektor">Sektor Usaha <span class="req">*</span></label>
-            <select id="juk-sektor" name="sektor" class="select-control" required>
-              <option value="Agribisnis & Pangan">Agribisnis &amp; Pangan</option>
-              <option value="Produk Olahan & UMKM">Produk Olahan &amp; UMKM</option>
-              <option value="Ritel & Kebutuhan Pokok">Ritel &amp; Kebutuhan Pokok</option>
-              <option value="Jasa & Pembiayaan">Jasa &amp; Pembiayaan</option>
-            </select>
+            <select id="juk-sektor" name="sektor" class="select-control" required></select>
             <div class="field-error" aria-live="polite"></div>
           </div>
           <div class="form-field">
@@ -1323,6 +1412,22 @@
             <input id="juk-nominal" name="nominal" type="text" inputmode="numeric" class="input-control" data-validate="numeric" data-minval="500" data-maxval="1000000000" required />
             <div class="field-error" aria-live="polite"></div>
           </div>
+          <div class="form-field form-span-2">
+            <label class="field-label" for="juk-deskripsi">Deskripsi Produk &amp; Peluang Kemitraan (Opsional)</label>
+            <textarea id="juk-deskripsi" name="deskripsi" rows="3" class="input-control" placeholder="Jelaskan keunggulan produk, kapasitas pasokan, atau skema kemitraan" data-validate="text"></textarea>
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+          <div id="juk-kemitraan-wrap" class="form-field form-span-2">
+            <label class="field-label" for="juk-kemitraan">Catatan Mitra Eksternal / Hasil Temu Usaha (Non-Transaksi)</label>
+            <textarea id="juk-kemitraan" name="catatanKemitraan" rows="2" class="input-control" placeholder="Contoh: Mitra perusahaan atau DEKOPINDA daerah lain (tanpa transaksi uang)" data-validate="text"></textarea>
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+          <div class="form-field form-span-2">
+            <label class="field-label" for="juk-file">Upload Foto / Katalog Produk (Gambar/PDF/Word — Opsional)</label>
+            <input id="juk-file" name="fileKatalog" type="file" class="file-input-control" accept=".pdf,.doc,.docx,image/*" />
+            <div id="juk-file-preview" class="file-preview-box" hidden></div>
+            <div class="field-error" aria-live="polite"></div>
+          </div>
         </div>
         <div class="modal-footer">
           <button type="button" class="btn-secondary" data-close-modal="modal-juk">Batal</button>
@@ -1332,7 +1437,237 @@
     </div>
   </div>
 
-  <!-- Toast Notification -->
+  <!-- ==================== MODAL: CATATAN KEMITRAAN JUK (NON-TRANSAKSI) ==================== -->
+  <div id="modal-juk-kemitraan" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-juk-mitra-title" hidden>
+    <div class="modal-card modal-card-sm">
+      <div class="modal-header">
+        <div>
+          <h2 id="modal-juk-mitra-title" class="modal-title">Catat Hasil Kemitraan (Non-Transaksi)</h2>
+          <p id="modal-juk-mitra-subtitle" class="modal-subtitle">Rekam hasil temu mitra tanpa fitur jual beli uang.</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="modal-juk-kemitraan" aria-label="Tutup">&times;</button>
+      </div>
+      <form id="form-juk-kemitraan" novalidate>
+        <input type="hidden" id="juk-mitra-id" value="" />
+        <div class="form-field">
+          <label class="field-label" for="juk-mitra-catatan">Catatan Hasil Temu Mitra / Kemitraan <span class="req">*</span></label>
+          <textarea id="juk-mitra-catatan" name="catatanKemitraan" rows="4" class="input-control" placeholder="Contoh: Sudah dipertemukan dengan mitra koperasi konsumen Garut." data-validate="text" data-minlen="5" required></textarea>
+          <div class="field-error" aria-live="polite"></div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn-secondary" data-close-modal="modal-juk-kemitraan">Batal</button>
+          <button type="submit" class="btn-primary" disabled>Simpan Catatan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: PENUGASAN RAT OLEH KETUA ==================== -->
+  <div id="modal-assign-rat" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-assign-rat-title" hidden>
+    <div class="modal-card modal-card-sm">
+      <div class="modal-header">
+        <div>
+          <h2 id="modal-assign-rat-title" class="modal-title">Penugasan Unsur Pimpinan RAT</h2>
+          <p id="modal-assign-rat-subtitle" class="modal-subtitle">Tanggal RAT ditetapkan oleh koperasi (terkunci).</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="modal-assign-rat" aria-label="Tutup">&times;</button>
+      </div>
+      <form id="form-assign-rat" novalidate>
+        <input type="hidden" id="assign-rat-id" value="" />
+        <div class="form-field" style="margin-bottom: 10px;">
+          <span class="field-label">Tanggal &amp; Lokasi (Ditetapkan Koperasi)</span>
+          <div id="assign-rat-locked-info" class="locked-info-box">-</div>
+        </div>
+        <div id="assign-rat-pengurus-wrap" class="form-field" style="margin-bottom: 10px;">
+          <label class="field-label" for="assign-rat-pengurus">Tunjuk Unsur Pimpinan Hadir RAT (Struktur 2025–2030) <span class="req">*</span></label>
+          <select id="assign-rat-pengurus" name="pengurusHadir" class="select-control" required></select>
+          <div id="assign-rat-divisi-note" class="cell-sub" style="margin-top: 4px;" hidden></div>
+          <div class="field-error" aria-live="polite"></div>
+        </div>
+        <div class="form-field">
+          <label class="field-label" for="assign-rat-catatan">Catatan / Arahan Ketua (Opsional)</label>
+          <textarea id="assign-rat-catatan" name="catatanPembinaan" rows="2" class="input-control" placeholder="Contoh: Harap bawa laporan hasil RAT setelah acara selesai." data-validate="text"></textarea>
+          <div class="field-error" aria-live="polite"></div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn-secondary" data-close-modal="modal-assign-rat">Batal</button>
+          <button type="submit" class="btn-primary" disabled>Simpan Keputusan Ketua</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: CATAT SELESAI HADIR RAT (SEKRETARIAT) ==================== -->
+  <div id="modal-complete-rat" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-complete-rat-title" hidden>
+    <div class="modal-card modal-card-sm">
+      <div class="modal-header">
+        <div>
+          <h2 id="modal-complete-rat-title" class="modal-title">Catat Selesai Hadir RAT</h2>
+          <p id="modal-complete-rat-subtitle" class="modal-subtitle">Rekam hasil kehadiran Unsur Pimpinan sepulang dari lapangan.</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="modal-complete-rat" aria-label="Tutup">&times;</button>
+      </div>
+      <form id="form-complete-rat" novalidate>
+        <input type="hidden" id="complete-rat-id" value="" />
+        <div class="form-field" style="margin-bottom: 10px;">
+          <label class="field-label" for="complete-rat-lpj">Hasil LPJ RAT <span class="req">*</span></label>
+          <select id="complete-rat-lpj" name="hasilLpj" class="select-control" required>
+            <option value="LPJ Diterima">LPJ Diterima</option>
+            <option value="LPJ Diterima dengan Catatan">LPJ Diterima dengan Catatan</option>
+            <option value="LPJ Tidak Diterima">LPJ Tidak Diterima</option>
+          </select>
+          <div class="field-error" aria-live="polite"></div>
+        </div>
+        <div class="form-field" style="margin-bottom: 10px;">
+          <label class="field-label" for="complete-rat-catatan">Catatan Hasil Pembinaan RAT <span class="req">*</span></label>
+          <textarea id="complete-rat-catatan" name="catatanPembinaan" rows="3" class="input-control" placeholder="Contoh: RAT berjalan lancar, LPJ diterima anggota." data-validate="text" data-minlen="5" required></textarea>
+          <div class="field-error" aria-live="polite"></div>
+        </div>
+        <div class="form-field">
+          <label class="field-label" for="complete-rat-file">Upload Notulen / Laporan Hasil RAT (Opsional)</label>
+          <input id="complete-rat-file" name="fileHasilRat" type="file" class="file-input-control" accept=".pdf,.doc,.docx,image/*" />
+          <div id="complete-rat-file-preview" class="file-preview-box" hidden></div>
+          <div class="field-error" aria-live="polite"></div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn-secondary" data-close-modal="modal-complete-rat">Batal</button>
+          <button type="submit" class="btn-primary" disabled>Simpan Selesai Hadir</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: UPLOAD LAPORAN HASIL RAT ==================== -->
+  <div id="modal-upload-rat-report" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-rat-report-title" hidden>
+    <div class="modal-card modal-card-sm">
+      <div class="modal-header">
+        <div>
+          <h2 id="modal-rat-report-title" class="modal-title">Upload Laporan Hasil RAT</h2>
+          <p id="modal-rat-report-subtitle" class="modal-subtitle">Unggah dokumen hasil RAT dan pilih hasil keputusan LPJ.</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="modal-upload-rat-report" aria-label="Tutup">&times;</button>
+      </div>
+      <form id="form-upload-rat-report" novalidate>
+        <input type="hidden" id="rat-report-id" value="" />
+        <div class="form-field" style="margin-bottom: 10px;">
+          <label class="field-label" for="rat-report-lpj">Hasil LPJ RAT <span class="req">*</span></label>
+          <select id="rat-report-lpj" name="hasilLpj" class="select-control" required>
+            <option value="LPJ Diterima">LPJ Diterima</option>
+            <option value="LPJ Diterima dengan Catatan">LPJ Diterima dengan Catatan</option>
+            <option value="LPJ Tidak Diterima">LPJ Tidak Diterima</option>
+          </select>
+          <div class="field-error" aria-live="polite"></div>
+        </div>
+        <div class="form-field" style="margin-bottom: 10px;">
+          <label class="field-label" for="rat-report-file">Upload File Laporan Hasil RAT (PDF/Word/Gambar) <span class="req">*</span></label>
+          <input id="rat-report-file" name="fileHasilRat" type="file" class="file-input-control" accept=".pdf,.doc,.docx,image/*" required />
+          <div id="rat-report-file-preview" class="file-preview-box" hidden></div>
+          <div class="field-error" aria-live="polite"></div>
+        </div>
+        <div class="form-field">
+          <label class="field-label" for="rat-report-catatan">Catatan Ringkas Hasil RAT (Opsional)</label>
+          <textarea id="rat-report-catatan" name="catatanPembinaan" rows="2" class="input-control" data-validate="text"></textarea>
+          <div class="field-error" aria-live="polite"></div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn-secondary" data-close-modal="modal-upload-rat-report">Batal</button>
+          <button type="submit" class="btn-primary" disabled>Kirim Laporan Hasil RAT</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: KEPUTUSAN KETUA MEDIASI (PIMPINAN / ESKALASI BPKH) ==================== -->
+  <div id="modal-chair-mediasi" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-chair-med-title" hidden>
+    <div class="modal-card modal-card-sm">
+      <div class="modal-header">
+        <div>
+          <h2 id="modal-chair-med-title" class="modal-title">Keputusan Ketua DEKOPINDA</h2>
+          <p id="modal-chair-med-subtitle" class="modal-subtitle">Tunjuk Unsur Pimpinan atau tetapkan Eskalasi BPKH.</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="modal-chair-mediasi" aria-label="Tutup">&times;</button>
+      </div>
+      <form id="form-chair-mediasi" novalidate>
+        <input type="hidden" id="chair-med-id" value="" />
+        <div class="form-field" style="margin-bottom: 10px;">
+          <label class="field-label" for="chair-med-action">Keputusan Penanganan <span class="req">*</span></label>
+          <select id="chair-med-action" name="action" class="select-control" required>
+            <option value="delegate_pimpinan">1. Tunjuk Ketua / Unsur Pimpinan (Mediasi Pimpinan)</option>
+            <option value="escalate_bpkh">2. Eskalasi BPKH &mdash; Saefudin (Buntu / Jalur Hukum)</option>
+          </select>
+          <div class="field-error" aria-live="polite"></div>
+        </div>
+        <div id="chair-pimpinan-wrap" class="form-field" style="margin-bottom: 10px;">
+          <label class="field-label" for="chair-med-pimpinan">Pilih Ketua / Unsur Pimpinan (Struktur 2025–2030) <span class="req">*</span></label>
+          <select id="chair-med-pimpinan" name="penanggungJawab" class="select-control" required></select>
+          <div id="chair-med-divisi-note" class="cell-sub" style="margin-top: 4px;" hidden></div>
+          <div class="field-error" aria-live="polite"></div>
+        </div>
+        <div class="form-field">
+          <label class="field-label" for="chair-med-arahan">Arahan / Alasan Keputusan Ketua <span class="req">*</span></label>
+          <textarea id="chair-med-arahan" name="arahanKetua" rows="3" class="input-control" data-validate="text" data-minlen="6" required></textarea>
+          <div class="field-error" aria-live="polite"></div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn-secondary" data-close-modal="modal-chair-mediasi">Batal</button>
+          <button type="submit" class="btn-primary" disabled>Simpan Keputusan Ketua</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: PERSETUJUAN AGENDA DIKLAT OLEH KETUA ==================== -->
+  <div id="modal-approve-diklat" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-approve-dik-title" hidden>
+    <div class="modal-card modal-card-sm">
+      <div class="modal-header">
+        <div>
+          <h2 id="modal-approve-dik-title" class="modal-title">Persetujuan Agenda Kegiatan</h2>
+          <p id="modal-approve-dik-subtitle" class="modal-subtitle">Setujui agar tampil di Portal Anggota Koperasi.</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="modal-approve-diklat" aria-label="Tutup">&times;</button>
+      </div>
+      <form id="form-approve-diklat" novalidate>
+        <input type="hidden" id="approve-dik-id" value="" />
+        <div class="form-field" style="margin-bottom: 10px;">
+          <label class="field-label" for="approve-dik-status">Keputusan Ketua <span class="req">*</span></label>
+          <select id="approve-dik-status" name="statusPersetujuan" class="select-control" required>
+            <option value="Disetujui / Dibuka">Disetujui / Dibuka untuk Pendaftaran</option>
+            <option value="Perlu Revisi">Perlu Revisi / Catatan Perbaikan</option>
+          </select>
+          <div class="field-error" aria-live="polite"></div>
+        </div>
+        <div class="form-field">
+          <label class="field-label" for="approve-dik-catatan">Catatan / Instruksi Ketua (Opsional)</label>
+          <textarea id="approve-dik-catatan" name="catatanKetua" rows="3" class="input-control" data-validate="text"></textarea>
+          <div class="field-error" aria-live="polite"></div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn-secondary" data-close-modal="modal-approve-diklat">Batal</button>
+          <button type="submit" class="btn-primary">Simpan Keputusan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: PRATINJAU DOKUMEN / GAMBAR ==================== -->
+  <div id="modal-file-preview" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-preview-title" hidden>
+    <div class="modal-card modal-card-wide">
+      <div class="modal-header">
+        <div>
+          <h2 id="modal-preview-title" class="modal-title">Pratinjau Dokumen</h2>
+          <p id="modal-preview-subtitle" class="modal-subtitle">Lampiran digital SIM-DEKOPINDA Kabupaten Bandung.</p>
+        </div>
+        <button type="button" class="icon-btn" data-close-modal="modal-file-preview" aria-label="Tutup">&times;</button>
+      </div>
+      <div id="modal-preview-body" class="file-preview-modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn-secondary" data-close-modal="modal-file-preview">Tutup</button>
+        <a id="modal-preview-newtab" href="#" target="_blank" rel="noopener" class="btn-secondary">Buka Tab Baru</a>
+        <a id="modal-preview-download" href="#" class="btn-primary" download>Unduh File</a>
+      </div>
+    </div>
+  </div>
+
   <div id="toast-container" class="toast-container" aria-live="polite"></div>
 
   <script src="js/validation.js"></script>
